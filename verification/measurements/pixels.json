@@ -1,0 +1,3650 @@
+[
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "floor",
+  "nominal": {
+   "u": 408,
+   "v": 180,
+   "cell": [
+    136,
+    60
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 2.0094724208293093,
+   "passed": false
+  },
+  "corner": {
+   "u": 408.00009545324383,
+   "v": 179.99998011299354,
+   "cell": [
+    136,
+    59
+   ],
+   "sceneDepth": 1.4500000000000002,
+   "groundDepth": 2.0094724398610277,
+   "passed": false
+  },
+  "center": {
+   "u": 408.5000318177479,
+   "v": 180.49999911613304,
+   "cell": [
+    136,
+    60
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 2.0080361293099953,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "floor",
+  "nominal": {
+   "u": 374,
+   "v": 426,
+   "cell": [
+    124,
+    142
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5388344675271846,
+   "passed": true
+  },
+  "corner": {
+   "u": 373.99988863788224,
+   "v": 426.0000225386073,
+   "cell": [
+    124,
+    142
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.538834455495147,
+   "passed": true
+  },
+  "center": {
+   "u": 374.5000636354959,
+   "v": 426.49998188072743,
+   "cell": [
+    124,
+    142
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5379920547392705,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "floor",
+  "nominal": {
+   "u": 630,
+   "v": 422,
+   "cell": [
+    210,
+    140
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.496369280718985,
+   "passed": true
+  },
+  "corner": {
+   "u": 630,
+   "v": 421.99998983553,
+   "cell": [
+    210,
+    140
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.496369295057772,
+   "passed": true
+  },
+  "center": {
+   "u": 630.4999363645042,
+   "v": 422.50000883866954,
+   "cell": [
+    210,
+    140
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4955726936138403,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "floor",
+  "nominal": {
+   "u": 874,
+   "v": 326,
+   "cell": [
+    291,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5929092997234258,
+   "passed": true
+  },
+  "corner": {
+   "u": 873.999968182252,
+   "v": 325.99998055492705,
+   "cell": [
+    291,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5929093374183685,
+   "passed": true
+  },
+  "center": {
+   "u": 874.4999045467562,
+   "v": 326.4999995580665,
+   "cell": [
+    291,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.592006663875838,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "foreground",
+  "nominal": {
+   "u": 68,
+   "v": 156,
+   "cell": [
+    22,
+    52
+   ],
+   "sceneDepth": 0.625,
+   "groundDepth": 2.1993353763395938,
+   "passed": false
+  },
+  "corner": {
+   "u": 68.0000556810589,
+   "v": 156.0000225386073,
+   "cell": [
+    22,
+    52
+   ],
+   "sceneDepth": 0.625,
+   "groundDepth": 2.1993352856012915,
+   "passed": false
+  },
+  "center": {
+   "u": 68.49999204556302,
+   "v": 156.49998188072746,
+   "cell": [
+    22,
+    52
+   ],
+   "sceneDepth": 0.625,
+   "groundDepth": 2.197615033997115,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "foreground",
+  "nominal": {
+   "u": 658,
+   "v": 80,
+   "cell": [
+    219,
+    26
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.197260395666049,
+   "passed": true
+  },
+  "corner": {
+   "u": 658.0000159088739,
+   "v": 79.99999779033261,
+   "cell": [
+    219,
+    26
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1972603960980024,
+   "passed": true
+  },
+  "center": {
+   "u": 658.4999522733781,
+   "v": 80.49998696296244,
+   "cell": [
+    219,
+    26
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1955432969306825,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "foreground",
+  "nominal": {
+   "u": 652,
+   "v": 170,
+   "cell": [
+    217,
+    56
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 1.9557142247847485,
+   "passed": false
+  },
+  "corner": {
+   "u": 652.0000636354958,
+   "v": 170.00001767733906,
+   "cell": [
+    217,
+    56
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 1.955714162258246,
+   "passed": false
+  },
+  "center": {
+   "u": 652.5,
+   "v": 170.4999770194592,
+   "cell": [
+    217,
+    56
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 1.9543537909039186,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 72,
+  "tag": "foreground",
+  "nominal": {
+   "u": 698,
+   "v": 240,
+   "cell": [
+    232,
+    80
+   ],
+   "sceneDepth": 1.35,
+   "groundDepth": 1.78830191075606,
+   "passed": false
+  },
+  "corner": {
+   "u": 697.9999363645042,
+   "v": 239.99999337099786,
+   "cell": [
+    232,
+    79
+   ],
+   "sceneDepth": 1.375,
+   "groundDepth": 1.7883019407758147,
+   "passed": false
+  },
+  "center": {
+   "u": 698.5001113621178,
+   "v": 240.50001237413736,
+   "cell": [
+    232,
+    80
+   ],
+   "sceneDepth": 1.35,
+   "groundDepth": 1.7871642508040355,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "floor",
+  "nominal": {
+   "u": 784,
+   "v": 106,
+   "cell": [
+    261,
+    35
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.0477099898487934,
+   "passed": true
+  },
+  "corner": {
+   "u": 783.999968182252,
+   "v": 106.00000154676717,
+   "cell": [
+    261,
+    35
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.047710014445723,
+   "passed": true
+  },
+  "center": {
+   "u": 784.4999045467562,
+   "v": 106.49999071939699,
+   "cell": [
+    261,
+    35
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.0459484775315815,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "floor",
+  "nominal": {
+   "u": 908,
+   "v": 220,
+   "cell": [
+    302,
+    73
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7054112121191782,
+   "passed": true
+  },
+  "corner": {
+   "u": 907.9999363645042,
+   "v": 220.00000883866954,
+   "cell": [
+    302,
+    73
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7054112357782134,
+   "passed": true
+  },
+  "center": {
+   "u": 908.5001113621178,
+   "v": 220.50002784180901,
+   "cell": [
+    302,
+    73
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.704189020475736,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "floor",
+  "nominal": {
+   "u": 614,
+   "v": 280,
+   "cell": [
+    204,
+    93
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7832095842461044,
+   "passed": true
+  },
+  "corner": {
+   "u": 613.9998886378822,
+   "v": 280.00002209667383,
+   "cell": [
+    204,
+    93
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7832096163140718,
+   "passed": true
+  },
+  "center": {
+   "u": 614.5000636354958,
+   "v": 280.499981438794,
+   "cell": [
+    204,
+    93
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7818735084479282,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "floor",
+  "nominal": {
+   "u": 402,
+   "v": 410,
+   "cell": [
+    134,
+    136
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.676025185517702,
+   "passed": true
+  },
+  "corner": {
+   "u": 401.99990454675617,
+   "v": 410.00001104833694,
+   "cell": [
+    133,
+    136
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.6760252236804454,
+   "passed": true
+  },
+  "center": {
+   "u": 402.50007954436984,
+   "v": 410.49997039045707,
+   "cell": [
+    134,
+    136
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.6748448557916864,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "foreground",
+  "nominal": {
+   "u": 182,
+   "v": 202,
+   "cell": [
+    60,
+    67
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 2.385776980031035,
+   "passed": false
+  },
+  "corner": {
+   "u": 181.99998409112604,
+   "v": 201.9999809968605,
+   "cell": [
+    60,
+    67
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 2.385777067210845,
+   "passed": false
+  },
+  "center": {
+   "u": 182.50003977218492,
+   "v": 202.5,
+   "cell": [
+    60,
+    67
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 2.383385962463009,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "foreground",
+  "nominal": {
+   "u": 478,
+   "v": 100,
+   "cell": [
+    159,
+    33
+   ],
+   "sceneDepth": 1.75,
+   "groundDepth": 2.3874120507650805,
+   "passed": false
+  },
+  "corner": {
+   "u": 478.000015908874,
+   "v": 100.0000121531706,
+   "cell": [
+    159,
+    33
+   ],
+   "sceneDepth": 1.75,
+   "groundDepth": 2.387411987913116,
+   "passed": false
+  },
+  "center": {
+   "u": 478.4999522733781,
+   "v": 100.50000132580043,
+   "cell": [
+    159,
+    33
+   ],
+   "sceneDepth": 1.75,
+   "groundDepth": 2.38501785858359,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "foreground",
+  "nominal": {
+   "u": 572,
+   "v": 402,
+   "cell": [
+    190,
+    134
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5919587286176804,
+   "passed": true
+  },
+  "corner": {
+   "u": 571.9999840911261,
+   "v": 402.0000053032017,
+   "cell": [
+    190,
+    134
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5919587288624941,
+   "passed": true
+  },
+  "center": {
+   "u": 572.4999204556301,
+   "v": 402.50002430634123,
+   "cell": [
+    190,
+    134
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5908937992883387,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 190,
+  "tag": "foreground",
+  "nominal": {
+   "u": 678,
+   "v": 462,
+   "cell": [
+    226,
+    154
+   ],
+   "sceneDepth": 0.9,
+   "groundDepth": 1.4524411590956492,
+   "passed": false
+  },
+  "corner": {
+   "u": 678.0000954532438,
+   "v": 462.000018561206,
+   "cell": [
+    226,
+    154
+   ],
+   "sceneDepth": 0.9,
+   "groundDepth": 1.4524410913230006,
+   "passed": false
+  },
+  "center": {
+   "u": 678.500031817748,
+   "v": 462.49997790332617,
+   "cell": [
+    226,
+    154
+   ],
+   "sceneDepth": 0.9,
+   "groundDepth": 1.4515546678831794,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "floor",
+  "nominal": {
+   "u": 276,
+   "v": 328,
+   "cell": [
+    92,
+    109
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7895160777608052,
+   "passed": true
+  },
+  "corner": {
+   "u": 275.9999522733781,
+   "v": 327.99999690646564,
+   "cell": [
+    91,
+    109
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.789516109144388,
+   "passed": true
+  },
+  "center": {
+   "u": 276.49988863788224,
+   "v": 328.50001590960517,
+   "cell": [
+    92,
+    109
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7884453765001656,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "floor",
+  "nominal": {
+   "u": 628,
+   "v": 204,
+   "cell": [
+    209,
+    68
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7912153312673027,
+   "passed": true
+  },
+  "corner": {
+   "u": 628.0000159088739,
+   "v": 203.99999734839915,
+   "cell": [
+    209,
+    67
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7912153266460646,
+   "passed": true
+  },
+  "center": {
+   "u": 628.4999522733781,
+   "v": 204.50001635153865,
+   "cell": [
+    209,
+    68
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7901425602385284,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "floor",
+  "nominal": {
+   "u": 514,
+   "v": 464,
+   "cell": [
+    171,
+    154
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4981813447400922,
+   "passed": true
+  },
+  "corner": {
+   "u": 513.999968182252,
+   "v": 463.9999752517253,
+   "cell": [
+    171,
+    154
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4981813846568364,
+   "passed": true
+  },
+  "center": {
+   "u": 514.4999045467562,
+   "v": 464.4999942548648,
+   "cell": [
+    171,
+    154
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4974308324285468,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "floor",
+  "nominal": {
+   "u": 742,
+   "v": 352,
+   "cell": [
+    247,
+    117
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5351059508112854,
+   "passed": true
+  },
+  "corner": {
+   "u": 742.0000636354958,
+   "v": 352.00001414187125,
+   "cell": [
+    247,
+    117
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.53510590831194,
+   "passed": true
+  },
+  "center": {
+   "u": 742.5,
+   "v": 352.4999734839914,
+   "cell": [
+    247,
+    117
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5343179829861178,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "foreground",
+  "nominal": {
+   "u": 62,
+   "v": 420,
+   "cell": [
+    20,
+    140
+   ],
+   "sceneDepth": 1.25,
+   "groundDepth": 1.7625131341739682,
+   "passed": false
+  },
+  "corner": {
+   "u": 61.99998409112603,
+   "v": 419.9999734839914,
+   "cell": [
+    20,
+    139
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 1.76251318358275,
+   "passed": false
+  },
+  "center": {
+   "u": 62.50003977218493,
+   "v": 420.4999924871309,
+   "cell": [
+    20,
+    140
+   ],
+   "sceneDepth": 1.25,
+   "groundDepth": 1.7614744473101767,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "foreground",
+  "nominal": {
+   "u": 518,
+   "v": 72,
+   "cell": [
+    172,
+    24
+   ],
+   "sceneDepth": 1.75,
+   "groundDepth": 2.110742005789261,
+   "passed": false
+  },
+  "corner": {
+   "u": 517.9999363645042,
+   "v": 71.99999204519742,
+   "cell": [
+    172,
+    23
+   ],
+   "sceneDepth": 1.725,
+   "groundDepth": 2.1107420724673864,
+   "passed": false
+  },
+  "center": {
+   "u": 518.5001113621178,
+   "v": 72.50001104833692,
+   "cell": [
+    172,
+    24
+   ],
+   "sceneDepth": 1.75,
+   "groundDepth": 2.109252412591739,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "foreground",
+  "nominal": {
+   "u": 870,
+   "v": 462,
+   "cell": [
+    290,
+    154
+   ],
+   "sceneDepth": 1.25,
+   "groundDepth": 1.373360086381487,
+   "passed": false
+  },
+  "corner": {
+   "u": 870,
+   "v": 462.000018561206,
+   "cell": [
+    290,
+    154
+   ],
+   "sceneDepth": 1.25,
+   "groundDepth": 1.3733600690199186,
+   "passed": false
+  },
+  "center": {
+   "u": 870.4999363645042,
+   "v": 462.49997790332617,
+   "cell": [
+    290,
+    154
+   ],
+   "sceneDepth": 1.25,
+   "groundDepth": 1.372729401168752,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 304,
+  "tag": "foreground",
+  "nominal": {
+   "u": 920,
+   "v": 376,
+   "cell": [
+    306,
+    125
+   ],
+   "sceneDepth": 1.2000000000000002,
+   "groundDepth": 1.4406076878622183,
+   "passed": false
+  },
+  "corner": {
+   "u": 920.0000795443699,
+   "v": 375.9999717162575,
+   "cell": [
+    306,
+    125
+   ],
+   "sceneDepth": 1.2000000000000002,
+   "groundDepth": 1.4406076883809336,
+   "passed": false
+  },
+  "center": {
+   "u": 920.5000159088739,
+   "v": 376.499990719397,
+   "cell": [
+    306,
+    125
+   ],
+   "sceneDepth": 1.2000000000000002,
+   "groundDepth": 1.4399137004093623,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "floor",
+  "nominal": {
+   "u": 220,
+   "v": 324,
+   "cell": [
+    73,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8659693022034993,
+   "passed": true
+  },
+  "corner": {
+   "u": 219.99992045563016,
+   "v": 324.00002386440775,
+   "cell": [
+    73,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8659692857444856,
+   "passed": true
+  },
+  "center": {
+   "u": 220.50009545324383,
+   "v": 324.4999832065279,
+   "cell": [
+    73,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8647685019465614,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "floor",
+  "nominal": {
+   "u": 358,
+   "v": 450,
+   "cell": [
+    119,
+    150
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.6019441231878782,
+   "passed": true
+  },
+  "corner": {
+   "u": 358.000015908874,
+   "v": 449.99998011299357,
+   "cell": [
+    119,
+    149
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.6019441479791192,
+   "passed": true
+  },
+  "center": {
+   "u": 358.4999522733781,
+   "v": 450.49999911613304,
+   "cell": [
+    119,
+    150
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.6010590337810393,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "floor",
+  "nominal": {
+   "u": 472,
+   "v": 122,
+   "cell": [
+    157,
+    40
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.2318660307024047,
+   "passed": true
+  },
+  "corner": {
+   "u": 472.0000636354959,
+   "v": 122.00001303703756,
+   "cell": [
+    157,
+    40
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.231865957257114,
+   "passed": true
+  },
+  "center": {
+   "u": 472.5,
+   "v": 122.50000220966739,
+   "cell": [
+    157,
+    40
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.230148346288145,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "floor",
+  "nominal": {
+   "u": 786,
+   "v": 262,
+   "cell": [
+    262,
+    87
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7716572539242739,
+   "passed": true
+  },
+  "corner": {
+   "u": 785.9999522733781,
+   "v": 261.9999942548648,
+   "cell": [
+    261,
+    87
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7716572813351386,
+   "passed": true
+  },
+  "center": {
+   "u": 786.4998886378822,
+   "v": 262.5000132580043,
+   "cell": [
+    262,
+    87
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7705747547449304,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "foreground",
+  "nominal": {
+   "u": 262,
+   "v": 140,
+   "cell": [
+    87,
+    46
+   ],
+   "sceneDepth": 2.1,
+   "groundDepth": 2.3010430091007503,
+   "passed": false
+  },
+  "corner": {
+   "u": 262.0000636354959,
+   "v": 140.00001104833692,
+   "cell": [
+    87,
+    46
+   ],
+   "sceneDepth": 2.1,
+   "groundDepth": 2.3010429371037255,
+   "passed": false
+  },
+  "center": {
+   "u": 262.5,
+   "v": 140.50000022096674,
+   "cell": [
+    87,
+    46
+   ],
+   "sceneDepth": 2.1,
+   "groundDepth": 2.2992172444206957,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "foreground",
+  "nominal": {
+   "u": 338,
+   "v": 200,
+   "cell": [
+    112,
+    66
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.09286399097644,
+   "passed": false
+  },
+  "corner": {
+   "u": 337.9999363645041,
+   "v": 200.0000243063412,
+   "cell": [
+    112,
+    66
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.0928639612415343,
+   "passed": false
+  },
+  "center": {
+   "u": 338.50011136211776,
+   "v": 200.49998364846135,
+   "cell": [
+    112,
+    66
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.091353519931685,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "foreground",
+  "nominal": {
+   "u": 598,
+   "v": 236,
+   "cell": [
+    199,
+    78
+   ],
+   "sceneDepth": 0.9750000000000001,
+   "groundDepth": 1.893579810537451,
+   "passed": false
+  },
+  "corner": {
+   "u": 598.0000159088739,
+   "v": 236.00002032893994,
+   "cell": [
+    199,
+    78
+   ],
+   "sceneDepth": 0.9750000000000001,
+   "groundDepth": 1.8935797620276518,
+   "passed": false
+  },
+  "center": {
+   "u": 598.4999522733781,
+   "v": 236.49997967106006,
+   "cell": [
+    199,
+    78
+   ],
+   "sceneDepth": 0.9750000000000001,
+   "groundDepth": 1.8923432884978029,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 440,
+  "tag": "foreground",
+  "nominal": {
+   "u": 568,
+   "v": 400,
+   "cell": [
+    189,
+    133
+   ],
+   "sceneDepth": 0.9500000000000001,
+   "groundDepth": 1.6148317379687807,
+   "passed": false
+  },
+  "corner": {
+   "u": 568.0000159088739,
+   "v": 399.99998895166306,
+   "cell": [
+    189,
+    133
+   ],
+   "sceneDepth": 0.9500000000000001,
+   "groundDepth": 1.6148317498702354,
+   "passed": false
+  },
+  "center": {
+   "u": 568.4999522733781,
+   "v": 400.5000079548026,
+   "cell": [
+    189,
+    133
+   ],
+   "sceneDepth": 0.9500000000000001,
+   "groundDepth": 1.6139323409394404,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "floor",
+  "nominal": {
+   "u": 162,
+   "v": 286,
+   "cell": [
+    54,
+    95
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.9584591018598954,
+   "passed": true
+  },
+  "corner": {
+   "u": 162.00002386331096,
+   "v": 286.00001149027037,
+   "cell": [
+    54,
+    95
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.9584590648877374,
+   "passed": true
+  },
+  "center": {
+   "u": 162.49996022781508,
+   "v": 286.49997083239055,
+   "cell": [
+    54,
+    95
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.9571231018278832,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "floor",
+  "nominal": {
+   "u": 324,
+   "v": 490,
+   "cell": [
+    108,
+    163
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5448864145504828,
+   "passed": true
+  },
+  "corner": {
+   "u": 324.0000477266219,
+   "v": 490.00000883866954,
+   "cell": [
+    108,
+    163
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5448863876261072,
+   "passed": true
+  },
+  "center": {
+   "u": 324.499984091126,
+   "v": 490.500027841809,
+   "cell": [
+    108,
+    163
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5440548859554748,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "floor",
+  "nominal": {
+   "u": 702,
+   "v": 208,
+   "cell": [
+    234,
+    69
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8601871178263538,
+   "passed": true
+  },
+  "corner": {
+   "u": 701.9999045467562,
+   "v": 207.99997039045707,
+   "cell": [
+    233,
+    69
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8601872192481046,
+   "passed": true
+  },
+  "center": {
+   "u": 702.5000795443699,
+   "v": 208.49998939359656,
+   "cell": [
+    234,
+    69
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.858981698326123,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "floor",
+  "nominal": {
+   "u": 854,
+   "v": 444,
+   "cell": [
+    284,
+    148
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4470695496534773,
+   "passed": true
+  },
+  "corner": {
+   "u": 853.9998886378822,
+   "v": 443.999990719397,
+   "cell": [
+    284,
+    147
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4470695913410014,
+   "passed": true
+  },
+  "center": {
+   "u": 854.5000636354958,
+   "v": 444.5000097225365,
+   "cell": [
+    284,
+    148
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4463399611693282,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "foreground",
+  "nominal": {
+   "u": 70,
+   "v": 152,
+   "cell": [
+    23,
+    50
+   ],
+   "sceneDepth": 1.625,
+   "groundDepth": 2.3656586475473818,
+   "passed": false
+  },
+  "corner": {
+   "u": 70.00003977218492,
+   "v": 151.99998983553004,
+   "cell": [
+    23,
+    50
+   ],
+   "sceneDepth": 1.625,
+   "groundDepth": 2.3656586504161137,
+   "passed": false
+  },
+  "center": {
+   "u": 70.49997613668904,
+   "v": 152.50000883866954,
+   "cell": [
+    23,
+    50
+   ],
+   "sceneDepth": 1.625,
+   "groundDepth": 2.3637094790568183,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "foreground",
+  "nominal": {
+   "u": 214,
+   "v": 124,
+   "cell": [
+    71,
+    41
+   ],
+   "sceneDepth": 1.675,
+   "groundDepth": 2.348317417818139,
+   "passed": false
+  },
+  "corner": {
+   "u": 213.99996818225205,
+   "v": 123.99999955806652,
+   "cell": [
+    71,
+    41
+   ],
+   "sceneDepth": 1.675,
+   "groundDepth": 2.3483174422940523,
+   "passed": false
+  },
+  "center": {
+   "u": 214.49990454675617,
+   "v": 124.49998873069634,
+   "cell": [
+    71,
+    41
+   ],
+   "sceneDepth": 1.675,
+   "groundDepth": 2.346396823858339,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "foreground",
+  "nominal": {
+   "u": 460,
+   "v": 150,
+   "cell": [
+    153,
+    50
+   ],
+   "sceneDepth": 1.125,
+   "groundDepth": 2.114506634826081,
+   "passed": false
+  },
+  "corner": {
+   "u": 459.99992045563016,
+   "v": 150.00000331450107,
+   "cell": [
+    153,
+    50
+   ],
+   "sceneDepth": 1.125,
+   "groundDepth": 2.114506673263371,
+   "passed": false
+  },
+  "center": {
+   "u": 460.50009545324383,
+   "v": 150.4999924871309,
+   "cell": [
+    153,
+    50
+   ],
+   "sceneDepth": 1.125,
+   "groundDepth": 2.1129492018594065,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 558,
+  "tag": "foreground",
+  "nominal": {
+   "u": 556,
+   "v": 292,
+   "cell": [
+    185,
+    97
+   ],
+   "sceneDepth": 1.5250000000000001,
+   "groundDepth": 1.7672074894907046,
+   "passed": false
+  },
+  "corner": {
+   "u": 556.0001113621178,
+   "v": 292.00000088386696,
+   "cell": [
+    185,
+    97
+   ],
+   "sceneDepth": 1.5250000000000001,
+   "groundDepth": 1.7672074421473203,
+   "passed": false
+  },
+  "center": {
+   "u": 556.5000477266219,
+   "v": 292.50001988700643,
+   "cell": [
+    185,
+    97
+   ],
+   "sceneDepth": 1.5250000000000001,
+   "groundDepth": 1.7661194858267202,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "floor",
+  "nominal": {
+   "u": 110,
+   "v": 150,
+   "cell": [
+    36,
+    50
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7981237433421509,
+   "passed": true
+  },
+  "corner": {
+   "u": 109.99996022781508,
+   "v": 150.00000331450107,
+   "cell": [
+    36,
+    50
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7981237503370826,
+   "passed": true
+  },
+  "center": {
+   "u": 110.50001590887398,
+   "v": 150.4999924871309,
+   "cell": [
+    36,
+    50
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.7971416817596533,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "floor",
+  "nominal": {
+   "u": 534,
+   "v": 222,
+   "cell": [
+    178,
+    74
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.577211000531845,
+   "passed": true
+  },
+  "corner": {
+   "u": 534.0000477266219,
+   "v": 222.00002519020816,
+   "cell": [
+    178,
+    74
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5772109570082606,
+   "passed": true
+  },
+  "center": {
+   "u": 534.4999840911261,
+   "v": 222.4999845323283,
+   "cell": [
+    178,
+    74
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5764553898372182,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "floor",
+  "nominal": {
+   "u": 252,
+   "v": 430,
+   "cell": [
+    84,
+    143
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4026399453050469,
+   "passed": true
+  },
+  "corner": {
+   "u": 251.99990454675617,
+   "v": 429.99999558066526,
+   "cell": [
+    83,
+    143
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.402639967956726,
+   "passed": true
+  },
+  "center": {
+   "u": 252.50007954436984,
+   "v": 430.5000145838047,
+   "cell": [
+    84,
+    143
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4020422648054953,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "floor",
+  "nominal": {
+   "u": 702,
+   "v": 478,
+   "cell": [
+    234,
+    159
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.280249817207253,
+   "passed": true
+  },
+  "corner": {
+   "u": 701.9999045467562,
+   "v": 477.99997039045707,
+   "cell": [
+    233,
+    159
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.2802498571700058,
+   "passed": true
+  },
+  "center": {
+   "u": 702.5000795443699,
+   "v": 478.49998939359654,
+   "cell": [
+    234,
+    159
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.2797518922532476,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "foreground",
+  "nominal": {
+   "u": 312,
+   "v": 54,
+   "cell": [
+    104,
+    18
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8986800314210268,
+   "passed": true
+  },
+  "corner": {
+   "u": 311.99990454675617,
+   "v": 53.99999403389806,
+   "cell": [
+    103,
+    17
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 1.898680075775602,
+   "passed": false
+  },
+  "center": {
+   "u": 312.50007954436984,
+   "v": 54.50001303703756,
+   "cell": [
+    104,
+    18
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.897585032534003,
+   "passed": true
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "foreground",
+  "nominal": {
+   "u": 760,
+   "v": 126,
+   "cell": [
+    253,
+    42
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 1.6477063832464223,
+   "passed": false
+  },
+  "corner": {
+   "u": 759.9999204556301,
+   "v": 125.99998607909549,
+   "cell": [
+    253,
+    41
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 1.6477064234945207,
+   "passed": false
+  },
+  "center": {
+   "u": 760.5000954532438,
+   "v": 126.50000508223498,
+   "cell": [
+    253,
+    42
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 1.6468816770301888,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "foreground",
+  "nominal": {
+   "u": 454,
+   "v": 382,
+   "cell": [
+    151,
+    127
+   ],
+   "sceneDepth": 1.2750000000000001,
+   "groundDepth": 1.4124127497063885,
+   "passed": false
+  },
+  "corner": {
+   "u": 453.9999681822521,
+   "v": 382.0000207708734,
+   "cell": [
+    151,
+    127
+   ],
+   "sceneDepth": 1.2750000000000001,
+   "groundDepth": 1.412412734693913,
+   "passed": false
+  },
+  "center": {
+   "u": 454.49990454675617,
+   "v": 382.49998011299357,
+   "cell": [
+    151,
+    127
+   ],
+   "sceneDepth": 1.2750000000000001,
+   "groundDepth": 1.4118067823117142,
+   "passed": false
+  }
+ },
+ {
+  "key": "room",
+  "frame": 680,
+  "tag": "foreground",
+  "nominal": {
+   "u": 896,
+   "v": 446,
+   "cell": [
+    298,
+    148
+   ],
+   "sceneDepth": 0.925,
+   "groundDepth": 1.2762226645228,
+   "passed": false
+  },
+  "corner": {
+   "u": 896.000031817748,
+   "v": 446.0000070709356,
+   "cell": [
+    298,
+    148
+   ],
+   "sceneDepth": 0.925,
+   "groundDepth": 1.2762226536143513,
+   "passed": false
+  },
+  "center": {
+   "u": 896.499968182252,
+   "v": 446.5000260740751,
+   "cell": [
+    298,
+    148
+   ],
+   "sceneDepth": 0.925,
+   "groundDepth": 1.2757278536598369,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "floor",
+  "nominal": {
+   "u": 422,
+   "v": 96,
+   "cell": [
+    140,
+    32
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.597804200606727,
+   "passed": true
+  },
+  "corner": {
+   "u": 421.999984091126,
+   "v": 96.00000928060301,
+   "cell": [
+    140,
+    32
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.597804198507524,
+   "passed": true
+  },
+  "center": {
+   "u": 422.49992045563016,
+   "v": 96.49999845323283,
+   "cell": [
+    140,
+    32
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.5977865268121128,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "floor",
+  "nominal": {
+   "u": 504,
+   "v": 204,
+   "cell": [
+    168,
+    68
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.59217179859027,
+   "passed": true
+  },
+  "corner": {
+   "u": 504.0000477266219,
+   "v": 203.99999734839915,
+   "cell": [
+    168,
+    67
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.5921718022106757,
+   "passed": true
+  },
+  "center": {
+   "u": 504.499984091126,
+   "v": 204.50001635153865,
+   "cell": [
+    168,
+    68
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.592154203923235,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "floor",
+  "nominal": {
+   "u": 446,
+   "v": 318,
+   "cell": [
+    148,
+    106
+   ],
+   "sceneDepth": 2.5,
+   "groundDepth": 2.5762174647304583,
+   "passed": false
+  },
+  "corner": {
+   "u": 446.0000318177479,
+   "v": 317.9999748097918,
+   "cell": [
+    148,
+    105
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.576217469548169,
+   "passed": true
+  },
+  "center": {
+   "u": 446.4999681822521,
+   "v": 318.49999381293134,
+   "cell": [
+    148,
+    106
+   ],
+   "sceneDepth": 2.5,
+   "groundDepth": 2.5762000872216846,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "floor",
+  "nominal": {
+   "u": 558,
+   "v": 440,
+   "cell": [
+    186,
+    146
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.571295590711489,
+   "passed": false
+  },
+  "corner": {
+   "u": 558.0000954532438,
+   "v": 440.0000176773391,
+   "cell": [
+    186,
+    146
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.57129559545745,
+   "passed": false
+  },
+  "center": {
+   "u": 558.500031817748,
+   "v": 440.4999770194592,
+   "cell": [
+    186,
+    146
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.5712782856606755,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "foreground",
+  "nominal": {
+   "u": 122,
+   "v": 108,
+   "cell": [
+    40,
+    36
+   ],
+   "sceneDepth": 2.35,
+   "groundDepth": 2.5756320526978946,
+   "passed": false
+  },
+  "corner": {
+   "u": 121.99998409112602,
+   "v": 107.99998806779612,
+   "cell": [
+    40,
+    35
+   ],
+   "sceneDepth": 2.325,
+   "groundDepth": 2.5756320528375003,
+   "passed": false
+  },
+  "center": {
+   "u": 122.50003977218492,
+   "v": 108.50000707093562,
+   "cell": [
+    40,
+    36
+   ],
+   "sceneDepth": 2.35,
+   "groundDepth": 2.575614686657263,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "foreground",
+  "nominal": {
+   "u": 122,
+   "v": 284,
+   "cell": [
+    40,
+    94
+   ],
+   "sceneDepth": 1.55,
+   "groundDepth": 2.5574817897640014,
+   "passed": false
+  },
+  "corner": {
+   "u": 121.99998409112602,
+   "v": 283.9999951387318,
+   "cell": [
+    40,
+    94
+   ],
+   "sceneDepth": 1.55,
+   "groundDepth": 2.5574817891775843,
+   "passed": false
+  },
+  "center": {
+   "u": 122.50003977218492,
+   "v": 284.50001414187125,
+   "cell": [
+    40,
+    94
+   ],
+   "sceneDepth": 1.55,
+   "groundDepth": 2.557464666890185,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "foreground",
+  "nominal": {
+   "u": 830,
+   "v": 132,
+   "cell": [
+    276,
+    44
+   ],
+   "sceneDepth": 1.5750000000000002,
+   "groundDepth": 2.6229307764001266,
+   "passed": false
+  },
+  "corner": {
+   "u": 830.0000795443699,
+   "v": 132.00000530320173,
+   "cell": [
+    276,
+    44
+   ],
+   "sceneDepth": 1.5750000000000002,
+   "groundDepth": 2.622930781530992,
+   "passed": false
+  },
+  "center": {
+   "u": 830.5000159088739,
+   "v": 132.49999447583153,
+   "cell": [
+    276,
+    44
+   ],
+   "sceneDepth": 1.5750000000000002,
+   "groundDepth": 2.6229127663338176,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 52,
+  "tag": "foreground",
+  "nominal": {
+   "u": 762,
+   "v": 422,
+   "cell": [
+    254,
+    140
+   ],
+   "sceneDepth": 1.975,
+   "groundDepth": 2.5873113433100308,
+   "passed": false
+  },
+  "corner": {
+   "u": 761.9999045467562,
+   "v": 421.99998983553,
+   "cell": [
+    253,
+    140
+   ],
+   "sceneDepth": 1.975,
+   "groundDepth": 2.5873113377173973,
+   "passed": false
+  },
+  "center": {
+   "u": 762.5000795443699,
+   "v": 422.50000883866954,
+   "cell": [
+    254,
+    140
+   ],
+   "sceneDepth": 1.975,
+   "groundDepth": 2.587293822007883,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "floor",
+  "nominal": {
+   "u": 336,
+   "v": 78,
+   "cell": [
+    112,
+    26
+   ],
+   "sceneDepth": 1.1500000000000001,
+   "groundDepth": 2.3230534933721594,
+   "passed": false
+  },
+  "corner": {
+   "u": 335.9999522733781,
+   "v": 78.00001126930366,
+   "cell": [
+    111,
+    26
+   ],
+   "sceneDepth": 1.125,
+   "groundDepth": 2.323053531239906,
+   "passed": false
+  },
+  "center": {
+   "u": 336.49988863788224,
+   "v": 78.50000044193348,
+   "cell": [
+    112,
+    26
+   ],
+   "sceneDepth": 1.1500000000000001,
+   "groundDepth": 2.3209469705392207,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "floor",
+  "nominal": {
+   "u": 494,
+   "v": 190,
+   "cell": [
+    164,
+    63
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8856226232980688,
+   "passed": true
+  },
+  "corner": {
+   "u": 493.99988863788224,
+   "v": 190.00000220966737,
+   "cell": [
+    164,
+    63
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8856227254661944,
+   "passed": true
+  },
+  "center": {
+   "u": 494.5000636354959,
+   "v": 190.50002121280687,
+   "cell": [
+    164,
+    63
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8842342845531403,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "floor",
+  "nominal": {
+   "u": 580,
+   "v": 418,
+   "cell": [
+    193,
+    139
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.4916142337133032,
+   "passed": true
+  },
+  "corner": {
+   "u": 579.9999204556301,
+   "v": 418.0000167934721,
+   "cell": [
+    193,
+    139
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.491614262004577,
+   "passed": true
+  },
+  "center": {
+   "u": 580.5000954532438,
+   "v": 418.49997613559225,
+   "cell": [
+    193,
+    139
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.490745374276326,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "floor",
+  "nominal": {
+   "u": 350,
+   "v": 470,
+   "cell": [
+    116,
+    156
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5737762283073753,
+   "passed": true
+  },
+  "corner": {
+   "u": 350.00007954436984,
+   "v": 470.00002430634123,
+   "cell": [
+    116,
+    156
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5737761445680087,
+   "passed": true
+  },
+  "center": {
+   "u": 350.500015908874,
+   "v": 470.49998364846135,
+   "cell": [
+    116,
+    156
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.5728090888616135,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "foreground",
+  "nominal": {
+   "u": 88,
+   "v": 262,
+   "cell": [
+    29,
+    87
+   ],
+   "sceneDepth": 1.1,
+   "groundDepth": 2.181558200370886,
+   "passed": false
+  },
+  "corner": {
+   "u": 88.00001590887398,
+   "v": 261.9999942548648,
+   "cell": [
+    29,
+    87
+   ],
+   "sceneDepth": 1.1,
+   "groundDepth": 2.18155819409679,
+   "passed": false
+  },
+  "center": {
+   "u": 88.49995227337809,
+   "v": 262.5000132580043,
+   "cell": [
+    29,
+    87
+   ],
+   "sceneDepth": 1.1,
+   "groundDepth": 2.1797002607088514,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "foreground",
+  "nominal": {
+   "u": 766,
+   "v": 144,
+   "cell": [
+    255,
+    48
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 1.7251090990097144,
+   "passed": false
+  },
+  "corner": {
+   "u": 766.0001113621178,
+   "v": 144.0000139209045,
+   "cell": [
+    255,
+    48
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 1.725108988857325,
+   "passed": false
+  },
+  "center": {
+   "u": 766.5000477266219,
+   "v": 144.50000309353433,
+   "cell": [
+    255,
+    48
+   ],
+   "sceneDepth": 1.3,
+   "groundDepth": 1.7239470320121435,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "foreground",
+  "nominal": {
+   "u": 882,
+   "v": 240,
+   "cell": [
+    294,
+    80
+   ],
+   "sceneDepth": 0.9750000000000001,
+   "groundDepth": 1.5150194293519958,
+   "passed": false
+  },
+  "corner": {
+   "u": 881.9999045467562,
+   "v": 239.99999337099786,
+   "cell": [
+    293,
+    79
+   ],
+   "sceneDepth": 0.9750000000000001,
+   "groundDepth": 1.5150194959245775,
+   "passed": false
+  },
+  "center": {
+   "u": 882.5000795443699,
+   "v": 240.50001237413736,
+   "cell": [
+    294,
+    80
+   ],
+   "sceneDepth": 0.9750000000000001,
+   "groundDepth": 1.5141230644559562,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 174,
+  "tag": "foreground",
+  "nominal": {
+   "u": 942,
+   "v": 460,
+   "cell": [
+    314,
+    153
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.267324517370095,
+   "passed": true
+  },
+  "corner": {
+   "u": 941.9999045467562,
+   "v": 460.0000022096674,
+   "cell": [
+    313,
+    153
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.26732455666792,
+   "passed": true
+  },
+  "center": {
+   "u": 942.5000795443699,
+   "v": 460.50002121280687,
+   "cell": [
+    314,
+    153
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.2666972233324447,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "floor",
+  "nominal": {
+   "u": 170,
+   "v": 176,
+   "cell": [
+    56,
+    58
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.182607806377936,
+   "passed": false
+  },
+  "corner": {
+   "u": 169.99996022781508,
+   "v": 176.00000707093562,
+   "cell": [
+    56,
+    58
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.1826078105735007,
+   "passed": false
+  },
+  "center": {
+   "u": 170.50001590887396,
+   "v": 176.50002607407512,
+   "cell": [
+    56,
+    58
+   ],
+   "sceneDepth": 1.9500000000000002,
+   "groundDepth": 2.1817023267159064,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "floor",
+  "nominal": {
+   "u": 416,
+   "v": 158,
+   "cell": [
+    138,
+    52
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.121157446650635,
+   "passed": true
+  },
+  "corner": {
+   "u": 416.0000318177479,
+   "v": 158.00000905963628,
+   "cell": [
+    138,
+    52
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.121157423345955,
+   "passed": true
+  },
+  "center": {
+   "u": 416.4999681822521,
+   "v": 158.49999823226608,
+   "cell": [
+    138,
+    52
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1203022804180547,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "floor",
+  "nominal": {
+   "u": 318,
+   "v": 432,
+   "cell": [
+    106,
+    144
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.827178628442495,
+   "passed": true
+  },
+  "corner": {
+   "u": 318.00009545324383,
+   "v": 432.00001193220385,
+   "cell": [
+    106,
+    144
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8271785920434684,
+   "passed": true
+  },
+  "center": {
+   "u": 318.5000318177479,
+   "v": 432.499971274324,
+   "cell": [
+    106,
+    144
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8265440528439536,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "floor",
+  "nominal": {
+   "u": 568,
+   "v": 440,
+   "cell": [
+    189,
+    146
+   ],
+   "sceneDepth": 1.6,
+   "groundDepth": 1.7581610381938368,
+   "passed": false
+  },
+  "corner": {
+   "u": 568.0000159088739,
+   "v": 440.0000176773391,
+   "cell": [
+    189,
+    146
+   ],
+   "sceneDepth": 1.6,
+   "groundDepth": 1.7581610178301708,
+   "passed": false
+  },
+  "center": {
+   "u": 568.4999522733781,
+   "v": 440.4999770194592,
+   "cell": [
+    189,
+    146
+   ],
+   "sceneDepth": 1.6,
+   "groundDepth": 1.7575735021660694,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "foreground",
+  "nominal": {
+   "u": 66,
+   "v": 216,
+   "cell": [
+    22,
+    72
+   ],
+   "sceneDepth": 1.875,
+   "groundDepth": 2.1626041471009607,
+   "passed": false
+  },
+  "corner": {
+   "u": 65.99995227337809,
+   "v": 215.99997613559225,
+   "cell": [
+    21,
+    71
+   ],
+   "sceneDepth": 1.875,
+   "groundDepth": 2.1626041980500847,
+   "passed": false
+  },
+  "center": {
+   "u": 66.50000795443698,
+   "v": 216.49999513873175,
+   "cell": [
+    22,
+    72
+   ],
+   "sceneDepth": 1.875,
+   "groundDepth": 2.161715232283237,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "foreground",
+  "nominal": {
+   "u": 182,
+   "v": 450,
+   "cell": [
+    60,
+    150
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.843653233683827,
+   "passed": true
+  },
+  "corner": {
+   "u": 181.99998409112604,
+   "v": 449.99998011299357,
+   "cell": [
+    60,
+    149
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8436532583599663,
+   "passed": true
+  },
+  "center": {
+   "u": 182.50003977218492,
+   "v": 450.49999911613304,
+   "cell": [
+    60,
+    150
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.8430071345068686,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "foreground",
+  "nominal": {
+   "u": 918,
+   "v": 220,
+   "cell": [
+    306,
+    73
+   ],
+   "sceneDepth": 0.9,
+   "groundDepth": 1.8919702036140165,
+   "passed": false
+  },
+  "corner": {
+   "u": 918.0000954532438,
+   "v": 220.00000883866954,
+   "cell": [
+    306,
+    73
+   ],
+   "sceneDepth": 0.9,
+   "groundDepth": 1.8919701679550873,
+   "passed": false
+  },
+  "center": {
+   "u": 918.500031817748,
+   "v": 220.50002784180901,
+   "cell": [
+    306,
+    73
+   ],
+   "sceneDepth": 0.9,
+   "groundDepth": 1.891289772970106,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 296,
+  "tag": "foreground",
+  "nominal": {
+   "u": 792,
+   "v": 408,
+   "cell": [
+    264,
+    136
+   ],
+   "sceneDepth": 1.175,
+   "groundDepth": 1.7357627932626898,
+   "passed": false
+  },
+  "corner": {
+   "u": 791.9999045467562,
+   "v": 407.9999946967983,
+   "cell": [
+    263,
+    135
+   ],
+   "sceneDepth": 1.1500000000000001,
+   "groundDepth": 1.735762820037365,
+   "passed": false
+  },
+  "center": {
+   "u": 792.5000795443699,
+   "v": 408.50001369993777,
+   "cell": [
+    264,
+    136
+   ],
+   "sceneDepth": 1.175,
+   "groundDepth": 1.7351900665883695,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "floor",
+  "nominal": {
+   "u": 190,
+   "v": 200,
+   "cell": [
+    63,
+    66
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 2.302658400912091,
+   "passed": false
+  },
+  "corner": {
+   "u": 190.00003977218492,
+   "v": 200.0000243063412,
+   "cell": [
+    63,
+    66
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 2.3026583535210547,
+   "passed": false
+  },
+  "center": {
+   "u": 190.49997613668904,
+   "v": 200.49998364846135,
+   "cell": [
+    63,
+    66
+   ],
+   "sceneDepth": 1.425,
+   "groundDepth": 2.30184143294075,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "floor",
+  "nominal": {
+   "u": 528,
+   "v": 90,
+   "cell": [
+    176,
+    30
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.2613167455073295,
+   "passed": true
+  },
+  "corner": {
+   "u": 528.0000954532438,
+   "v": 89.99999005649677,
+   "cell": [
+    176,
+    29
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.261316710835544,
+   "passed": true
+  },
+  "center": {
+   "u": 528.500031817748,
+   "v": 90.50000905963627,
+   "cell": [
+    176,
+    30
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.2605287901859685,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "floor",
+  "nominal": {
+   "u": 600,
+   "v": 304,
+   "cell": [
+    200,
+    101
+   ],
+   "sceneDepth": 1.875,
+   "groundDepth": 2.0204992098197323,
+   "passed": false
+  },
+  "corner": {
+   "u": 600,
+   "v": 303.9999796710601,
+   "cell": [
+    200,
+    101
+   ],
+   "sceneDepth": 1.875,
+   "groundDepth": 2.0204992276515976,
+   "passed": false
+  },
+  "center": {
+   "u": 600.4999363645042,
+   "v": 304.49999867419956,
+   "cell": [
+    200,
+    101
+   ],
+   "sceneDepth": 1.875,
+   "groundDepth": 2.019870166028565,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "floor",
+  "nominal": {
+   "u": 368,
+   "v": 442,
+   "cell": [
+    122,
+    147
+   ],
+   "sceneDepth": 1.6500000000000001,
+   "groundDepth": 1.9884433973585613,
+   "passed": false
+  },
+  "corner": {
+   "u": 367.9999363645041,
+   "v": 441.99997436785833,
+   "cell": [
+    122,
+    147
+   ],
+   "sceneDepth": 1.6500000000000001,
+   "groundDepth": 1.9884434426387916,
+   "passed": false
+  },
+  "center": {
+   "u": 368.50011136211776,
+   "v": 442.49999337099786,
+   "cell": [
+    122,
+    147
+   ],
+   "sceneDepth": 1.6500000000000001,
+   "groundDepth": 1.9878340920567608,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "foreground",
+  "nominal": {
+   "u": 90,
+   "v": 198,
+   "cell": [
+    30,
+    66
+   ],
+   "sceneDepth": 1.375,
+   "groundDepth": 2.3556609396897175,
+   "passed": false
+  },
+  "corner": {
+   "u": 90,
+   "v": 198.00000795480258,
+   "cell": [
+    30,
+    66
+   ],
+   "sceneDepth": 1.375,
+   "groundDepth": 2.3556609302051044,
+   "passed": false
+  },
+  "center": {
+   "u": 90.5000556810589,
+   "v": 198.50002695794208,
+   "cell": [
+    30,
+    66
+   ],
+   "sceneDepth": 1.375,
+   "groundDepth": 2.3548058431433425,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "foreground",
+  "nominal": {
+   "u": 74,
+   "v": 358,
+   "cell": [
+    24,
+    119
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1863038197890114,
+   "passed": true
+  },
+  "corner": {
+   "u": 74.00000795443698,
+   "v": 358.00000353546784,
+   "cell": [
+    24,
+    119
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1863038126061256,
+   "passed": true
+  },
+  "center": {
+   "u": 74.4999443189411,
+   "v": 358.5000225386073,
+   "cell": [
+    24,
+    119
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1855672905748538,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "foreground",
+  "nominal": {
+   "u": 870,
+   "v": 326,
+   "cell": [
+    290,
+    108
+   ],
+   "sceneDepth": 0.8250000000000001,
+   "groundDepth": 1.9052098076776622,
+   "passed": false
+  },
+  "corner": {
+   "u": 870,
+   "v": 325.99998055492705,
+   "cell": [
+    290,
+    108
+   ],
+   "sceneDepth": 0.8250000000000001,
+   "groundDepth": 1.9052098228432714,
+   "passed": false
+  },
+  "center": {
+   "u": 870.4999363645042,
+   "v": 326.4999995580665,
+   "cell": [
+    290,
+    108
+   ],
+   "sceneDepth": 0.8250000000000001,
+   "groundDepth": 1.904650491504819,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 417,
+  "tag": "foreground",
+  "nominal": {
+   "u": 816,
+   "v": 482,
+   "cell": [
+    272,
+    160
+   ],
+   "sceneDepth": 0.775,
+   "groundDepth": 1.8071713322310317,
+   "passed": false
+  },
+  "corner": {
+   "u": 815.9999522733781,
+   "v": 482.00000309353436,
+   "cell": [
+    271,
+    160
+   ],
+   "sceneDepth": 0.775,
+   "groundDepth": 1.8071713446209103,
+   "passed": false
+  },
+  "center": {
+   "u": 816.4998886378822,
+   "v": 482.50002209667383,
+   "cell": [
+    272,
+    160
+   ],
+   "sceneDepth": 0.775,
+   "groundDepth": 1.806668088862372,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "floor",
+  "nominal": {
+   "u": 322,
+   "v": 144,
+   "cell": [
+    107,
+    48
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.3333977774797576,
+   "passed": true
+  },
+  "corner": {
+   "u": 322.0000636354959,
+   "v": 144.0000139209045,
+   "cell": [
+    107,
+    48
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.3333977420582745,
+   "passed": true
+  },
+  "center": {
+   "u": 322.5,
+   "v": 144.50000309353433,
+   "cell": [
+    107,
+    48
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.3325659254172395,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "floor",
+  "nominal": {
+   "u": 550,
+   "v": 228,
+   "cell": [
+    183,
+    76
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.170354367511206,
+   "passed": true
+  },
+  "corner": {
+   "u": 549.9999204556301,
+   "v": 228.00001458380473,
+   "cell": [
+    183,
+    76
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.170354366583754,
+   "passed": true
+  },
+  "center": {
+   "u": 550.5000954532438,
+   "v": 228.49997392592488,
+   "cell": [
+    183,
+    76
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.169634700899918,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "floor",
+  "nominal": {
+   "u": 344,
+   "v": 426,
+   "cell": [
+    114,
+    142
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.9881161819552127,
+   "passed": true
+  },
+  "corner": {
+   "u": 343.99988863788224,
+   "v": 426.0000225386073,
+   "cell": [
+    114,
+    142
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.9881161786823167,
+   "passed": true
+  },
+  "center": {
+   "u": 344.5000636354959,
+   "v": 426.49998188072743,
+   "cell": [
+    114,
+    142
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.987512278575296,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "floor",
+  "nominal": {
+   "u": 622,
+   "v": 448,
+   "cell": [
+    207,
+    149
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.9182744661299285,
+   "passed": true
+  },
+  "corner": {
+   "u": 622.0000636354958,
+   "v": 448.00002342247427,
+   "cell": [
+    207,
+    149
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.9182744330860801,
+   "passed": true
+  },
+  "center": {
+   "u": 622.5,
+   "v": 448.4999827645944,
+   "cell": [
+    207,
+    149
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 1.917712250989774,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "foreground",
+  "nominal": {
+   "u": 122,
+   "v": 220,
+   "cell": [
+    40,
+    73
+   ],
+   "sceneDepth": 2.1,
+   "groundDepth": 2.276366007894194,
+   "passed": false
+  },
+  "corner": {
+   "u": 121.99998409112602,
+   "v": 220.00000883866954,
+   "cell": [
+    40,
+    73
+   ],
+   "sceneDepth": 2.1,
+   "groundDepth": 2.276365999699355,
+   "passed": false
+  },
+  "center": {
+   "u": 122.50003977218492,
+   "v": 220.50002784180901,
+   "cell": [
+    40,
+    73
+   ],
+   "sceneDepth": 2.1,
+   "groundDepth": 2.275574272745668,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "foreground",
+  "nominal": {
+   "u": 180,
+   "v": 342,
+   "cell": [
+    60,
+    114
+   ],
+   "sceneDepth": 1.9000000000000001,
+   "groundDepth": 2.111080152280188,
+   "passed": false
+  },
+  "corner": {
+   "u": 180,
+   "v": 341.9999920451974,
+   "cell": [
+    60,
+    113
+   ],
+   "sceneDepth": 1.9000000000000001,
+   "groundDepth": 2.111080161511904,
+   "passed": false
+  },
+  "center": {
+   "u": 180.50005568105888,
+   "v": 342.50001104833694,
+   "cell": [
+    60,
+    114
+   ],
+   "sceneDepth": 1.9000000000000001,
+   "groundDepth": 2.110399217089861,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "foreground",
+  "nominal": {
+   "u": 908,
+   "v": 102,
+   "cell": [
+    302,
+    34
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.2514950677378285,
+   "passed": true
+  },
+  "corner": {
+   "u": 907.9999363645042,
+   "v": 101.99999867419957,
+   "cell": [
+    302,
+    33
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.2514950840903665,
+   "passed": true
+  },
+  "center": {
+   "u": 908.5001113621178,
+   "v": 102.4999878468294,
+   "cell": [
+    302,
+    34
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.250720572032426,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 510,
+  "tag": "foreground",
+  "nominal": {
+   "u": 768,
+   "v": 378,
+   "cell": [
+    256,
+    126
+   ],
+   "sceneDepth": 1.0,
+   "groundDepth": 1.9620048342482395,
+   "passed": false
+  },
+  "corner": {
+   "u": 768.0000954532438,
+   "v": 377.99998806779615,
+   "cell": [
+    256,
+    125
+   ],
+   "sceneDepth": 1.0,
+   "groundDepth": 1.9620048295759975,
+   "passed": false
+  },
+  "center": {
+   "u": 768.500031817748,
+   "v": 378.5000070709356,
+   "cell": [
+    256,
+    126
+   ],
+   "sceneDepth": 1.0,
+   "groundDepth": 1.961416667644916,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "floor",
+  "nominal": {
+   "u": 128,
+   "v": 424,
+   "cell": [
+    42,
+    141
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.103909900013769,
+   "passed": true
+  },
+  "corner": {
+   "u": 128.00005568105888,
+   "v": 424.00000618706866,
+   "cell": [
+    42,
+    141
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1039098831343033,
+   "passed": true
+  },
+  "center": {
+   "u": 128.499992045563,
+   "v": 424.5000251902082,
+   "cell": [
+    42,
+    141
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1032686578717192,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "floor",
+  "nominal": {
+   "u": 322,
+   "v": 324,
+   "cell": [
+    107,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.1818570347906214,
+   "passed": true
+  },
+  "corner": {
+   "u": 322.0000636354959,
+   "v": 324.00002386440775,
+   "cell": [
+    107,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.181856994138257,
+   "passed": true
+  },
+  "center": {
+   "u": 322.5,
+   "v": 324.4999832065279,
+   "cell": [
+    107,
+    108
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.181167454070317,
+   "passed": true
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "floor",
+  "nominal": {
+   "u": 596,
+   "v": 324,
+   "cell": [
+    198,
+    108
+   ],
+   "sceneDepth": 1.2750000000000001,
+   "groundDepth": 2.1298828834270696,
+   "passed": false
+  },
+  "corner": {
+   "u": 596.000031817748,
+   "v": 324.00002386440775,
+   "cell": [
+    198,
+    108
+   ],
+   "sceneDepth": 1.2750000000000001,
+   "groundDepth": 2.1298828505800356,
+   "passed": false
+  },
+  "center": {
+   "u": 596.499968182252,
+   "v": 324.4999832065279,
+   "cell": [
+    198,
+    108
+   ],
+   "sceneDepth": 1.2750000000000001,
+   "groundDepth": 2.1292257654397035,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "floor",
+  "nominal": {
+   "u": 646,
+   "v": 464,
+   "cell": [
+    215,
+    154
+   ],
+   "sceneDepth": 1.175,
+   "groundDepth": 1.9746882818600429,
+   "passed": false
+  },
+  "corner": {
+   "u": 646.0001113621178,
+   "v": 463.9999752517253,
+   "cell": [
+    215,
+    154
+   ],
+   "sceneDepth": 1.175,
+   "groundDepth": 1.9746882881633625,
+   "passed": false
+  },
+  "center": {
+   "u": 646.5000477266219,
+   "v": 464.4999942548648,
+   "cell": [
+    215,
+    154
+   ],
+   "sceneDepth": 1.175,
+   "groundDepth": 1.9741234011543085,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "foreground",
+  "nominal": {
+   "u": 158,
+   "v": 178,
+   "cell": [
+    52,
+    59
+   ],
+   "sceneDepth": 1.925,
+   "groundDepth": 2.408023829337555,
+   "passed": false
+  },
+  "corner": {
+   "u": 158.00005568105888,
+   "v": 178.00002342247427,
+   "cell": [
+    52,
+    59
+   ],
+   "sceneDepth": 1.925,
+   "groundDepth": 2.408023782341284,
+   "passed": false
+  },
+  "center": {
+   "u": 158.499992045563,
+   "v": 178.49998276459442,
+   "cell": [
+    52,
+    59
+   ],
+   "sceneDepth": 1.925,
+   "groundDepth": 2.4071839081039994,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "foreground",
+  "nominal": {
+   "u": 612,
+   "v": 78,
+   "cell": [
+    204,
+    26
+   ],
+   "sceneDepth": 1.5250000000000001,
+   "groundDepth": 2.4455218142178383,
+   "passed": false
+  },
+  "corner": {
+   "u": 611.9999045467562,
+   "v": 78.00001126930366,
+   "cell": [
+    203,
+    26
+   ],
+   "sceneDepth": 1.5250000000000001,
+   "groundDepth": 2.4455218207383593,
+   "passed": false
+  },
+  "center": {
+   "u": 612.5000795443699,
+   "v": 78.50000044193348,
+   "cell": [
+    204,
+    26
+   ],
+   "sceneDepth": 1.5250000000000001,
+   "groundDepth": 2.4446554876943534,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "foreground",
+  "nominal": {
+   "u": 870,
+   "v": 446,
+   "cell": [
+    290,
+    148
+   ],
+   "sceneDepth": 0.775,
+   "groundDepth": 1.9566772079261798,
+   "passed": false
+  },
+  "corner": {
+   "u": 870,
+   "v": 446.0000070709356,
+   "cell": [
+    290,
+    148
+   ],
+   "sceneDepth": 0.775,
+   "groundDepth": 1.956677201185574,
+   "passed": false
+  },
+  "center": {
+   "u": 870.4999363645042,
+   "v": 446.5000260740751,
+   "cell": [
+    290,
+    148
+   ],
+   "sceneDepth": 0.775,
+   "groundDepth": 1.9561225703783114,
+   "passed": false
+  }
+ },
+ {
+  "key": "classic",
+  "frame": 610,
+  "tag": "foreground",
+  "nominal": {
+   "u": 408,
+   "v": 274,
+   "cell": [
+    136,
+    91
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.225258495115111,
+   "passed": true
+  },
+  "corner": {
+   "u": 408.00009545324383,
+   "v": 273.99997304205795,
+   "cell": [
+    136,
+    91
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.225258509059544,
+   "passed": true
+  },
+  "center": {
+   "u": 408.5000318177479,
+   "v": 274.4999920451974,
+   "cell": [
+    136,
+    91
+   ],
+   "sceneDepth": 0.0,
+   "groundDepth": 2.2245411944717004,
+   "passed": true
+  }
+ }
+]

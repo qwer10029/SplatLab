@@ -1,0 +1,18 @@
+{
+  "name": "splatlab-mr",
+  "private": true,
+  "description": "Offline 3D Gaussian Splatting navigation and mixed reality replay",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node SplatLab/src/serve.mjs",
+    "loop": "node ClassroomLoop/serve.mjs",
+    "test": "node tools/check-assets.mjs && node SplatLab/tools/test.mjs && node ClassroomLoop/verify.mjs",
+    "test:all": "node tools/check-assets.mjs && node SplatLab/tools/test.mjs --all-views && node ClassroomLoop/verify.mjs",
+    "test:docs": "node --test tools/check-links.test.mjs && node tools/check-links.mjs",
+    "test:ui": "node tools/test-ui.mjs",
+    "test:python": "python -B tools/test_serve.py && python -B tools/serve.py --check",
+    "build:offline": "python tools/portable.py"
+  }
+}

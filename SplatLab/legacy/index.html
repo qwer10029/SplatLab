@@ -1,0 +1,18 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Splat Lab · 高斯地图自主导航</title>
+<script type=importmap>{"imports":{"three":"./three.js"}}</script>
+<style>
+*{box-sizing:border-box}body{background:#091315;color:#edf6ef;font:15px "Microsoft YaHei",sans-serif;margin:0}main{max-width:min(1450px,157vh);margin:auto;padding:2vh 4vw}header,footer,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin-bottom:2.5vh}h1{font-size:24px;margin:6px 0}small,.tag{color:#95b2b2;font-size:13px}.tag{color:#77edd4;letter-spacing:2px;font:600 13px monospace}section{display:grid;grid-template-columns:2.1fr 1fr;gap:18px}article,aside{background:#112225;border:1px solid #253b40;border-radius:16px;overflow:hidden}.bar,footer,nav{padding:14px 18px}canvas{width:100%;display:block}#map{cursor:crosshair;max-height:62vh;object-fit:contain}#photo{background:#081112}button{font:inherit;border:1px solid #355154;background:transparent;color:#bdd2d1;border-radius:8px;padding:9px 14px;cursor:pointer}button.on,button:hover{background:#234241;color:#88f6d4;border-color:#68d9bd}#run{background:#78efcc;color:#092220;font-weight:bold;min-width:120px}input{accent-color:#67eace;flex:1;min-width:50px}b{color:#80f1d4}#note{line-height:1.7;margin:0;padding:0 18px 14px;color:#abc4c5}footer{padding:18px 0}#status{color:#ffca74}#stats{font:15px monospace;color:#bbd5d5}nav{justify-content:flex-start}nav button{flex:1;padding:9px 6px} @media(max-width:900px){section{grid-template-columns:1fr}#map{max-height:none}nav{font-size:12px}}
+</style>
+<main><header><div><div class=tag>SPLAT LAB &nbsp; / &nbsp; 01</div><h1>高斯地图自主导航</h1></div><div id=status>读取 3DGS 场景…</div></header>
+<section><article><div class=bar>手机实拍叠加 <small id=frame>K60 · 已配准视角</small></div>
+<canvas width=1200 height=675 id=photo></canvas>
+<div class=bar><label><input type=checkbox id=auto checked> 跟随视角</label><input id=seek aria-label=视角 type=range min=0 max=35 value=0></div>
+<nav id=steps><button>01　搜索</button><button>02　走廊</button><button>03　轨迹</button><button class=on>04　跟踪</button></nav><div id=note></div></article>
+<aside><div class=bar>俯视地图 <small>点击地面更换目标</small></div><canvas id=map width=600 height=696></canvas>
+<div class=bar><small>蓝灰 · 地面　橙 · 障碍　青 · 轨迹</small><b id=left></b></div>
+<nav id=goals><button class=on>绕瓶</button><button>右侧</button><button>远端</button></nav></aside></section>
+<footer><div id=stats></div><div><button id=reset>回到起点</button> <button id=run>开始导航</button></div></footer>
+<small>基于 Splat-Nav 的 Splat-Plan 平面复现　 /　预录画面 · 估计尺度 · 1∶3 运动学仿真 · 已知机器人位姿</small></main>
+<script type=module src=app.mjs></script></html>
+
+

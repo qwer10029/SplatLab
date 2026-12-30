@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>教室环线 · Splat Lab</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="loop.css">
+</head>
+<body>
+<main class="shell">
+  <header>
+    <div class="identity">
+      <svg viewBox="0 0 44 44" width="40" height="40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" d="M10 28V10h25v24H10"/><path d="m4 27 6 7-6 7h7l6-7-6-7Z" fill="currentColor"/><path fill="currentColor" d="M17 17h11v10H17z" opacity=".38"/></svg>
+      <div><small>SPLAT LAB</small><h1>教室环线</h1></div>
+    </div>
+    <nav id="advanced" hidden><a href="./" aria-current="page">环线回放</a><a href="orbit.html">三维浏览</a><a href="nav/?scene=class">交互规划</a></nav>
+    <div id="localHint" class="hint" hidden>双击同目录的 <b>Offline.cmd</b>，可旋转模型并交互规划</div>
+  </header>
+  <div class="toolbar">
+    <div class="seg" role="group" aria-label="回放内容">
+      <button id="film" type="button" aria-pressed="true">拍摄轨迹</button>
+      <button id="robot" type="button" aria-pressed="false">机器狗绕行</button>
+    </div>
+    <div class="facts" id="facts"></div>
+  </div>
+  <div class="stage">
+    <section class="map" aria-label="俯视重建">
+      <canvas id="map" width="1650" height="1396" aria-label="教室四边过道俯视图，点选轨迹跳到对应位置"></canvas>
+      <div class="layers">
+        <button type="button" id="line" aria-pressed="true"><i></i>轨迹</button>
+        <button type="button" id="access" aria-pressed="false"><i></i>通行范围</button>
+      </div>
+      <div class="unseen">观测不足</div>
+      <div class="legend" id="legend"></div>
+    </section>
+    <section class="comparison" aria-label="相同机位对照">
+      <figure>
+        <img id="real" alt="视频中的原始实拍帧">
+        <figcaption><strong>原片实拍</strong><span id="frame"></span></figcaption>
+        <span class="pin" hidden></span>
+      </figure>
+      <figure>
+        <img id="synthetic" alt="在实拍位姿渲染的高斯模型">
+        <figcaption><strong>3DGS 重建</strong><span id="quality"></span></figcaption>
+        <span class="pin" hidden></span>
+      </figure>
+    </section>
+  </div>
+  <section class="player" aria-label="回放控制">
+    <button id="play" type="button" aria-label="播放" title="空格播放或暂停">
+      <svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor"><path id="glyph" d="M7 4v16l13-8Z"/></svg>
+    </button>
+    <div class="counter" id="counter"></div>
+    <input id="progress" type="range" value="0" step="1" min="0" max="185" aria-label="回放进度">
+    <div class="buttons">
+      <button type="button" id="prev" aria-label="上一帧" title="上一步（←）"><svg viewBox="0 0 22 22"><path d="M5 5v12M17 5l-9 6 9 6z"/></svg></button>
+      <button type="button" id="next" aria-label="下一帧" title="下一步（→）"><svg viewBox="0 0 22 22"><path d="M17 5v12M5 5l9 6-9 6z"/></svg></button>
+      <select id="speed" aria-label="回放速度"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+    </div>
+  </section>
+  <footer><span id="help"></span><a href="loop.mp4" target="_blank" rel="noopener">查看 662 帧完整对照视频 ↗</a><span>单目估算尺度 · 黑色区域缺少有效观测</span></footer>
+  <p id="error" hidden role="alert"></p>
+</main>
+<script src="../local/video-204032-loop/preview.js"></script>
+<script src="map.js"></script>
+<script src="loop.js"></script>
+</body>
+</html>

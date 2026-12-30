@@ -1,0 +1,22 @@
+# Avoid platform-specific changes to files whose byte hashes appear in the reports.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.pdf binary
+*.docx binary
+*.splat binary
+*.npz binary
+*.jpg binary
+*.png binary
+*.bin binary
+*.mp4 binary
+local/** -text
+verification/** -text
+SplatLab/src/** -text
+SplatLab/tools/test.mjs -text
+ClassroomLoop/verify.mjs -text
+mobile/** -text
+demo/three.js -text linguist-vendored
+verification/public/** linguist-vendored
+local/** linguist-generated
+verification/measurements/** linguist-generated
+verification/tables/** linguist-generated

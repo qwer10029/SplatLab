@@ -1,0 +1,29 @@
+freshness, duplicates, recovery OK
+Virtual obstacle, exact minimum and unconstrained comparison OK
+162144 [ 1.9, -2.1 ] min K* 1.2715 baseline rejected 0 stop 0.0153
+162144 [ 1.8, -0.6 ] min K* 1.0568 baseline rejected 47 stop 0.0131
+162144 [ 1.5, 1 ] min K* 1.1213 baseline rejected 19 stop 0.0136
+204032 [ -5.9, -0.85 ] min K* 1.0065 baseline rejected 80 stop 0.0177
+204032 [ -5.9, -1.8 ] min K* 5.7566 baseline rejected 0 stop 0.0151
+204032 [ -3.8, -1.48 ] min K* 4.6062 baseline rejected 0 stop 0.0174
+Loop 16.596 m, connected turns and camera starts 186 OK
+204032-loop [ 5.28, -2.76 ] min K* 1.4704 baseline rejected 0 stop 0.0141
+204032-loop [ 0.06, -2.92 ] min K* 1.5258 baseline rejected 0 stop 0.0090
+204032-loop [ 5.15, 0.32 ] min K* 3.7718 baseline rejected 0 stop 0.0153
+bottle [ 0, -3.6 ] stop 0.0168
+bottle [ 0.8, -3 ] stop 0.0108
+bottle [ -0.6, -3.9 ] stop 0.0091
+{
+  "registered": 187,
+  "heldOut": 475,
+  "firstLastXZ": 0.2380348002106973,
+  "largestFrameStep": 0.04258793742931516,
+  "simulationSteps": 1890,
+  "loop": 1.0000000000000004,
+  "distance": 16.59600000000036,
+  "gap": 0.015750966542949885,
+  "minK": 1.5258430190249233,
+  "connectedCells": 2174,
+  "presets": 3,
+  "server": "passed"
+}

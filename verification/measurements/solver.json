@@ -1,0 +1,3592 @@
+{
+ "planner": "19d9635c72d4a421e86ac8d209f84284f18ac1e749a20fca48b8eada0f54a2af",
+ "groups": [
+  {
+   "id": "162144",
+   "data": [
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 17.3568,
+     "E": 3.9464794095590405e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 9.097348232702689e-17,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 4,
+     "iter": 17,
+     "E0": 49.99680000000002,
+     "E": 16.606812236888207,
+     "drop": 0.6678424971820557,
+     "dual": 21,
+     "freeBad": 41,
+     "rotate": 0,
+     "rest": 21,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 473,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 21125
+       }
+      ]
+     },
+     "last": {
+      "i": 548,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 21125
+       }
+      ]
+     }
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 8.326672684688674e-17,
+     "active": 2,
+     "iter": 19,
+     "E0": 26.41920000000002,
+     "E": 4.505477295487978,
+     "drop": 0.8294620088614351,
+     "dual": 0,
+     "freeBad": 90,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 3.7238012298709097e-16,
+     "active": 1,
+     "iter": 21,
+     "E0": 67.3536,
+     "E": 0.8150339509248948,
+     "drop": 0.9878991776100328,
+     "dual": 24,
+     "freeBad": 0,
+     "rotate": 24,
+     "rest": 0,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 7237
+       }
+      ]
+     },
+     "last": {
+      "i": 23,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 8087
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 1.4946689698987392e-17,
+     "jointGap": 0,
+     "tangentGap": 4.163336342344337e-17,
+     "active": 4,
+     "iter": 14,
+     "E0": 27.57120000000001,
+     "E": 13.27671855436169,
+     "drop": 0.5184569930085856,
+     "dual": 7,
+     "freeBad": 53,
+     "rotate": 0,
+     "rest": 7,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "floor"
+     ],
+     "first": {
+      "i": 328,
+      "why": [
+       {
+        "end": "front",
+        "type": "floor"
+       }
+      ]
+     },
+     "last": {
+      "i": 334,
+      "why": [
+       {
+        "end": "front",
+        "type": "floor"
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 1,
+     "iter": 19,
+     "E0": 17.2032,
+     "E": 1.4514062311850773,
+     "drop": 0.9156316132356145,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 39.3216,
+     "E": 8.9406967134463e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 32.64,
+     "E": 7.421476759199552e-12,
+     "drop": 0.9999999999997726,
+     "dual": 5,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 5,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 195,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 42639
+       }
+      ]
+     },
+     "last": {
+      "i": 199,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 42639
+       }
+      ]
+     }
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 3.6062763643820144e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 14,
+     "E0": 19.046400000000023,
+     "E": 1.642613482058438,
+     "drop": 0.9137572726573822,
+     "dual": 23,
+     "freeBad": 12,
+     "rotate": 17,
+     "rest": 6,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 8473
+       }
+      ]
+     },
+     "last": {
+      "i": 35,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 8473
+       }
+      ]
+     }
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 1,
+     "iter": 21,
+     "E0": 56.98560000000001,
+     "E": 1.5647255726139329,
+     "drop": 0.972541737340417,
+     "dual": 18,
+     "freeBad": 0,
+     "rotate": 18,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 8,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 10621
+       }
+      ]
+     },
+     "last": {
+      "i": 25,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 7237
+       }
+      ]
+     }
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 2.994477942805638e-17,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 2,
+     "iter": 19,
+     "E0": 20.889600000000005,
+     "E": 2.6464954003981793,
+     "drop": 0.8733103840955222,
+     "dual": 0,
+     "freeBad": 14,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 1.430477998132129e-16,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 1,
+     "iter": 20,
+     "E0": 30.412800000000004,
+     "E": 2.927105765711204,
+     "drop": 0.9037541506960489,
+     "dual": 0,
+     "freeBad": 32,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 0,
+     "iter": 20,
+     "E0": 20.505600000000012,
+     "E": 0.5939200000159508,
+     "drop": 0.9710362047432921,
+     "dual": 29,
+     "freeBad": 0,
+     "rotate": 16,
+     "rest": 13,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid",
+      "floor"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 16066
+       }
+      ]
+     },
+     "last": {
+      "i": 273,
+      "why": [
+       {
+        "end": "front",
+        "type": "floor"
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 1.0114625167556463e-16,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 16,
+     "E0": 23.270400000000006,
+     "E": 2.904516434141706,
+     "drop": 0.8751840778782615,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 1.1572696319132741e-16,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 3,
+     "iter": 17,
+     "E0": 31.872000000000003,
+     "E": 6.2629907381540875,
+     "drop": 0.8034955215187598,
+     "dual": 9,
+     "freeBad": 50,
+     "rotate": 9,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 6,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 77067
+       }
+      ]
+     },
+     "last": {
+      "i": 14,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 77067
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 3.14515490533504e-17,
+     "jointGap": 0,
+     "tangentGap": 8.326672684688674e-17,
+     "active": 4,
+     "iter": 13,
+     "E0": 44.236800000000024,
+     "E": 23.424081764819476,
+     "drop": 0.47048426276721045,
+     "dual": 4,
+     "freeBad": 125,
+     "rotate": 4,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 4,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 95202
+       }
+      ]
+     },
+     "last": {
+      "i": 7,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 95202
+       }
+      ]
+     }
+    },
+    {
+     "curves": 6,
+     "joints": 5,
+     "chords": 600,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 1,
+     "iter": 19,
+     "E0": 16.35840000000002,
+     "E": 1.3746952185498724,
+     "drop": 0.9159639562212765,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 25.958400000000005,
+     "E": 5.902256817556654e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 17,
+     "E0": 30.028800000000015,
+     "E": 2.92518880967037,
+     "drop": 0.9025872226106149,
+     "dual": 0,
+     "freeBad": 34,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 8.326672684688674e-17,
+     "active": 2,
+     "iter": 19,
+     "E0": 10.521599999999996,
+     "E": 1.411404162859811,
+     "drop": 0.8658565082440113,
+     "dual": 0,
+     "freeBad": 81,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 5.4518142859678724e-17,
+     "jointGap": 0,
+     "tangentGap": 8.326672684688674e-17,
+     "active": 3,
+     "iter": 14,
+     "E0": 45.77280000000002,
+     "E": 9.065075861986454,
+     "drop": 0.8019549631661936,
+     "dual": 13,
+     "freeBad": 63,
+     "rotate": 13,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 1,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 21125
+       }
+      ]
+     },
+     "last": {
+      "i": 13,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 21125
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 17.9712,
+     "E": 4.086177795808282e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 19.200000000000006,
+     "E": 4.3655745659689565e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 20,
+     "E0": 26.57280000000001,
+     "E": 1.6320000000174513,
+     "drop": 0.9385838150282451,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 3.52489365095061e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 13,
+     "E0": 23.884799999999988,
+     "E": 2.1913732306177716,
+     "drop": 0.9082523935466166,
+     "dual": 0,
+     "freeBad": 7,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 2.732543247274303e-17,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 3,
+     "iter": 16,
+     "E0": 12.74880000000001,
+     "E": 1.299982522930562,
+     "drop": 0.8980309893534638,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 6.826194489349908e-17,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 2,
+     "iter": 18,
+     "E0": 26.419200000000004,
+     "E": 3.780289096173387,
+     "drop": 0.8569112957177588,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 2.438550377842759e-16,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 3,
+     "E0": 95.0016,
+     "E": 7.897369833875091,
+     "drop": 0.9168711912865142,
+     "dual": 0,
+     "freeBad": 4,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 8.964592507150132e-17,
+     "jointGap": 0,
+     "tangentGap": 8.326672684688674e-17,
+     "active": 4,
+     "iter": 16,
+     "E0": 13.824000000000009,
+     "E": 2.524718553722813,
+     "drop": 0.8173670027688938,
+     "dual": 53,
+     "freeBad": 113,
+     "rotate": 0,
+     "rest": 53,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 12,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 17088
+       }
+      ]
+     },
+     "last": {
+      "i": 199,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 2454
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 1.2129797643603585e-16,
+     "jointGap": 0,
+     "tangentGap": 4.163336342344337e-17,
+     "active": 2,
+     "iter": 19,
+     "E0": 35.712,
+     "E": 4.979331037391868,
+     "drop": 0.8605698074207027,
+     "dual": 0,
+     "freeBad": 55,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 7.634531575671836e-17,
+     "jointGap": 0,
+     "tangentGap": 8.326672684688674e-17,
+     "active": 3,
+     "iter": 17,
+     "E0": 65.04960000000003,
+     "E": 13.044601898349425,
+     "drop": 0.7994668391758071,
+     "dual": 0,
+     "freeBad": 37,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 20,
+     "E0": 11.827199999999998,
+     "E": 0.8640000000071615,
+     "drop": 0.9269480519474464,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 3.331473489329134e-17,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 1,
+     "iter": 18,
+     "E0": 13.824000000000009,
+     "E": 0.9769150484339202,
+     "drop": 0.929331955408426,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 6,
+     "joints": 5,
+     "chords": 600,
+     "maxOutside": 6.093615430588277e-17,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 3,
+     "iter": 17,
+     "E0": 25.34400000000001,
+     "E": 3.9736475031425105,
+     "drop": 0.8432115095035311,
+     "dual": 17,
+     "freeBad": 25,
+     "rotate": 11,
+     "rest": 6,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 11200
+       }
+      ]
+     },
+     "last": {
+      "i": 26,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 74521
+       }
+      ]
+     }
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 6.290309810670095e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 3,
+     "iter": 13,
+     "E0": 68.0448,
+     "E": 11.601655557699617,
+     "drop": 0.8294997478470123,
+     "dual": 80,
+     "freeBad": 91,
+     "rotate": 21,
+     "rest": 59,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid",
+      "floor"
+     ],
+     "first": {
+      "i": 10,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 54477
+       }
+      ]
+     },
+     "last": {
+      "i": 458,
+      "why": [
+       {
+        "end": "front",
+        "type": "floor"
+       }
+      ]
+     }
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 1,
+     "iter": 19,
+     "E0": 7.219200000000001,
+     "E": 0.3706273253790463,
+     "drop": 0.9486608868878759,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 20,
+     "E0": 9.446400000000002,
+     "E": 0.5856000000061419,
+     "drop": 0.9380081300806506,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 3,
+     "E0": 68.73600000000002,
+     "E": 13.999574279020678,
+     "drop": 0.7963283537153649,
+     "dual": 20,
+     "freeBad": 34,
+     "rotate": 6,
+     "rest": 14,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 11283
+       }
+      ]
+     },
+     "last": {
+      "i": 357,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 6039
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 4.163336342344337e-17,
+     "active": 3,
+     "iter": 15,
+     "E0": 52.14720000000002,
+     "E": 12.24970039486731,
+     "drop": 0.7650938037925852,
+     "dual": 7,
+     "freeBad": 57,
+     "rotate": 0,
+     "rest": 7,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 404,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 71759
+       }
+      ]
+     },
+     "last": {
+      "i": 410,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 26357
+       }
+      ]
+     }
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 3,
+     "E0": 42.16319999999998,
+     "E": 7.458884323443583,
+     "drop": 0.8230949187100698,
+     "dual": 0,
+     "freeBad": 44,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    }
+   ]
+  },
+  {
+   "id": "204032",
+   "data": [
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 118.04159999999996,
+     "E": 6.709888128668786e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 20,
+     "E0": 12.979200000000002,
+     "E": 1.1804513634096868e-11,
+     "drop": 0.9999999999990905,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 15.129600000000002,
+     "E": 3.440072760701497e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 37.247999999999976,
+     "E": 8.469214656322978e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 21,
+     "E0": 72.65279999999998,
+     "E": 4.464293062005516,
+     "drop": 0.9385530487193128,
+     "dual": 0,
+     "freeBad": 12,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 6.661338147750939e-16,
+     "active": 0,
+     "iter": 19,
+     "E0": 8.21760000000001,
+     "E": 0.7065600000209584,
+     "drop": 0.9140186915862347,
+     "dual": 19,
+     "freeBad": 0,
+     "rotate": 13,
+     "rest": 6,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 124483
+       }
+      ]
+     },
+     "last": {
+      "i": 168,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 107094
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 70.34880000000003,
+     "E": 3.998866306511618e-12,
+     "drop": 0.9999999999999432,
+     "dual": 5,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 5,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 277,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 190765
+       }
+      ]
+     },
+     "last": {
+      "i": 281,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 112995
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 37.632000000000005,
+     "E": 8.556526157410343e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 18,
+     "E0": 12.672000000000018,
+     "E": 1.6768199155779673,
+     "drop": 0.8676751960560318,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 56.294400000000024,
+     "E": 3.199966156241824e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 1.4895204919483639e-15,
+     "active": 1,
+     "iter": 19,
+     "E0": 28.64640000000006,
+     "E": 4.087955695354461,
+     "drop": 0.8572960059429997,
+     "dual": 62,
+     "freeBad": 0,
+     "rotate": 25,
+     "rest": 37,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 24756
+       }
+      ]
+     },
+     "last": {
+      "i": 395,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 49250
+       }
+      ]
+     }
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 19,
+     "E0": 8.447999999999983,
+     "E": 0.48000000002374643,
+     "drop": 0.9431818181790071,
+     "dual": 2,
+     "freeBad": 0,
+     "rotate": 1,
+     "rest": 1,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 27411
+       }
+      ]
+     },
+     "last": {
+      "i": 1,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 27411
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 146.91839999999996,
+     "E": 8.351344169486017e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 81.40800000000002,
+     "E": 4.627509037009913e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 116.8896,
+     "E": 6.644404483845843e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 19,
+     "E0": 15.820800000000029,
+     "E": 1.631734195808321,
+     "drop": 0.896861461126598,
+     "dual": 2,
+     "freeBad": 6,
+     "rotate": 0,
+     "rest": 2,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 183,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 217080
+       }
+      ]
+     },
+     "last": {
+      "i": 184,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 61955
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 43.39200000000003,
+     "E": 9.866198532638982e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 25.881600000000006,
+     "E": 5.8847945005476e-12,
+     "drop": 0.9999999999997726,
+     "dual": 17,
+     "freeBad": 0,
+     "rotate": 9,
+     "rest": 8,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 30503
+       }
+      ]
+     },
+     "last": {
+      "i": 170,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 133203
+       }
+      ]
+     }
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 6.661338147750939e-16,
+     "active": 1,
+     "iter": 21,
+     "E0": 54.14399999999999,
+     "E": 2.986297767206688,
+     "drop": 0.9448452687794273,
+     "dual": 16,
+     "freeBad": 0,
+     "rotate": 11,
+     "rest": 5,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 12747
+       }
+      ]
+     },
+     "last": {
+      "i": 32,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 68321
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 225.1776,
+     "E": 7.77072273107376e-12,
+     "drop": 0.9999999999999655,
+     "dual": 1,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 1,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 493,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 3585
+       }
+      ]
+     },
+     "last": {
+      "i": 493,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 3585
+       }
+      ]
+     }
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 19,
+     "E0": 22.272000000000002,
+     "E": 1.6537600000282247,
+     "drop": 0.9257471264355144,
+     "dual": 15,
+     "freeBad": 0,
+     "rotate": 10,
+     "rest": 5,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 114987
+       }
+      ]
+     },
+     "last": {
+      "i": 223,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 24324
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 44.2368,
+     "E": 1.0058283805066543e-11,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 14.20799999999998,
+     "E": 3.2305251761437917e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 19,
+     "E0": 18.50880000000003,
+     "E": 1.4336000000319968,
+     "drop": 0.9225449515888662,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 37.86240000000001,
+     "E": 8.608913051415246e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 20,
+     "E0": 60.82559999999996,
+     "E": 7.152681772713709,
+     "drop": 0.882406720645358,
+     "dual": 92,
+     "freeBad": 7,
+     "rotate": 18,
+     "rest": 74,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 70721
+       },
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 10109
+       }
+      ]
+     },
+     "last": {
+      "i": 191,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 144819
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 73.88160000000002,
+     "E": 4.199682738002748e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 3.0571091539079156e-16,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 20,
+     "E0": 100.14720000000013,
+     "E": 13.728027444653277,
+     "drop": 0.8629215050979632,
+     "dual": 8,
+     "freeBad": 32,
+     "rotate": 0,
+     "rest": 8,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 396,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 54853
+       }
+      ]
+     },
+     "last": {
+      "i": 403,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 54853
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 183.168,
+     "E": 1.041189534577451e-11,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 123.57120000000003,
+     "E": 7.024209483346963e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 1.8538658741733383e-16,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 1,
+     "iter": 20,
+     "E0": 36.71040000000003,
+     "E": 2.6014225780114364,
+     "drop": 0.929136632180215,
+     "dual": 0,
+     "freeBad": 45,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 56.6784,
+     "E": 3.221794031767775e-12,
+     "drop": 0.9999999999999432,
+     "dual": 9,
+     "freeBad": 0,
+     "rotate": 9,
+     "rest": 0,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 51307
+       }
+      ]
+     },
+     "last": {
+      "i": 9,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 37008
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 83.71199999999997,
+     "E": 4.75847626841381e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 20,
+     "E0": 37.324799999999996,
+     "E": 3.841564059616418,
+     "drop": 0.8970774375317103,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 22.195199999999996,
+     "E": 5.046604200229974e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 30.719999999999985,
+     "E": 6.984919306363482e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 179.712,
+     "E": 1.0215444491045366e-11,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 15.129599999999979,
+     "E": 3.4400727550094356e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 24.576000000000008,
+     "E": 5.587935439398725e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 19,
+     "E0": 33.638400000000004,
+     "E": 3.7584601247954206,
+     "drop": 0.8882687605594969,
+     "dual": 9,
+     "freeBad": 0,
+     "rotate": 1,
+     "rest": 8,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 11,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 26895
+       }
+      ]
+     },
+     "last": {
+      "i": 248,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 108549
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "204032-loop",
+   "data": [
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 21,
+     "E0": 59.82719999999998,
+     "E": 5.307419023334565,
+     "drop": 0.9112875243478791,
+     "dual": 0,
+     "freeBad": 10,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 3.332294980281256e-16,
+     "active": 0,
+     "iter": 21,
+     "E0": 79.94880000000005,
+     "E": 2.1984000000161865,
+     "drop": 0.9725024015367812,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 19,
+     "E0": 78.33600000000008,
+     "E": 7.24321646158163,
+     "drop": 0.9075365545651856,
+     "dual": 0,
+     "freeBad": 14,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 17.817600000000002,
+     "E": 4.051253200364056e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 70.34879999999997,
+     "E": 3.99886631051385e-12,
+     "drop": 0.9999999999999432,
+     "dual": 13,
+     "freeBad": 0,
+     "rotate": 13,
+     "rest": 0,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 212502
+       }
+      ]
+     },
+     "last": {
+      "i": 12,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 103570
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 2.9495801592075064e-16,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 2,
+     "iter": 18,
+     "E0": 113.43360000000014,
+     "E": 21.599888421779795,
+     "drop": 0.8095812138398167,
+     "dual": 0,
+     "freeBad": 53,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 78.48960000000005,
+     "E": 6.009600000006532,
+     "drop": 0.9234344422699755,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 6.57818515915801e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 20,
+     "E0": 64.66560000000001,
+     "E": 5.501076370804817,
+     "drop": 0.9149304054890882,
+     "dual": 0,
+     "freeBad": 9,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 6,
+     "joints": 5,
+     "chords": 600,
+     "maxOutside": 2.7245138375294917e-16,
+     "jointGap": 0,
+     "tangentGap": 4.163336342344337e-17,
+     "active": 3,
+     "iter": 18,
+     "E0": 88.62720000000014,
+     "E": 8.474629649792142,
+     "drop": 0.9043789079448281,
+     "dual": 0,
+     "freeBad": 11,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 22,
+     "E0": 69.504,
+     "E": 3.9508449797649915e-12,
+     "drop": 0.9999999999999432,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 6,
+     "joints": 5,
+     "chords": 600,
+     "maxOutside": 5.096446378946022e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 4,
+     "iter": 19,
+     "E0": 159.20640000000006,
+     "E": 14.949503239191806,
+     "drop": 0.9060998600609536,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 5.551115123125783e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 3,
+     "iter": 16,
+     "E0": 64.89600000000007,
+     "E": 19.651166518395172,
+     "drop": 0.6971898650395225,
+     "dual": 4,
+     "freeBad": 42,
+     "rotate": 0,
+     "rest": 4,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 492,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 111089
+       }
+      ]
+     },
+     "last": {
+      "i": 495,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 99777
+       }
+      ]
+     }
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 1.3348671786163112e-15,
+     "active": 0,
+     "iter": 20,
+     "E0": 96.07679999999998,
+     "E": 6.968320000031298,
+     "drop": 0.9274713562480089,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 8,
+     "joints": 7,
+     "chords": 800,
+     "maxOutside": 1.622741573146458e-16,
+     "jointGap": 0,
+     "tangentGap": 6.661338147750939e-16,
+     "active": 6,
+     "iter": 16,
+     "E0": 180.6336000000002,
+     "E": 94.48961260205287,
+     "drop": 0.476899023204693,
+     "dual": 67,
+     "freeBad": 106,
+     "rotate": 15,
+     "rest": 52,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 390770
+       }
+      ]
+     },
+     "last": {
+      "i": 91,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 417674
+       }
+      ]
+     }
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 8.54770621236535e-18,
+     "jointGap": 0,
+     "tangentGap": 2.0816681711721685e-17,
+     "active": 2,
+     "iter": 5,
+     "E0": 70.11840000000002,
+     "E": 7.12566540111114,
+     "drop": 0.8983766685903966,
+     "dual": 11,
+     "freeBad": 0,
+     "rotate": 1,
+     "rest": 10,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 48880
+       }
+      ]
+     },
+     "last": {
+      "i": 312,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 99777
+       }
+      ]
+     }
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 1.3726206767529104e-16,
+     "jointGap": 0,
+     "tangentGap": 3.3306690738754696e-16,
+     "active": 2,
+     "iter": 16,
+     "E0": 126.10560000000018,
+     "E": 30.141825874513778,
+     "drop": 0.760979481684289,
+     "dual": 6,
+     "freeBad": 43,
+     "rotate": 6,
+     "rest": 0,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 154438
+       }
+      ]
+     },
+     "last": {
+      "i": 5,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 270487
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 23.423999999999992,
+     "E": 5.326000985535597e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 7,
+     "joints": 6,
+     "chords": 700,
+     "maxOutside": 1.1747679384176582e-16,
+     "jointGap": 0,
+     "tangentGap": 6.661338147750939e-16,
+     "active": 2,
+     "iter": 20,
+     "E0": 190.92479999999998,
+     "E": 17.054706013336883,
+     "drop": 0.9106731759659463,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 21,
+     "E0": 52.76159999999999,
+     "E": 0.967203371472785,
+     "drop": 0.9816684222716372,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 6.884736921238699e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 13,
+     "E0": 77.72160000000007,
+     "E": 20.943061742636054,
+     "drop": 0.7305374343472595,
+     "dual": 24,
+     "freeBad": 0,
+     "rotate": 11,
+     "rest": 13,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 4,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 356962
+       }
+      ]
+     },
+     "last": {
+      "i": 27,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 356962
+       }
+      ]
+     }
+    },
+    {
+     "curves": 7,
+     "joints": 6,
+     "chords": 700,
+     "maxOutside": 1.991660257898223e-16,
+     "jointGap": 0,
+     "tangentGap": 1.3322676295501878e-15,
+     "active": 3,
+     "iter": 19,
+     "E0": 76.41600000000005,
+     "E": 7.118775296327279,
+     "drop": 0.9068418224412783,
+     "dual": 20,
+     "freeBad": 45,
+     "rotate": 14,
+     "rest": 6,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 41946
+       }
+      ]
+     },
+     "last": {
+      "i": 19,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 425812
+       }
+      ]
+     }
+    },
+    {
+     "curves": 7,
+     "joints": 6,
+     "chords": 700,
+     "maxOutside": 1.9410528481585938e-16,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 1,
+     "iter": 19,
+     "E0": 70.11840000000002,
+     "E": 5.211606176898263,
+     "drop": 0.9256741999689345,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 3.16580752449826e-16,
+     "jointGap": 0,
+     "tangentGap": 1.3322676295501878e-15,
+     "active": 5,
+     "iter": 14,
+     "E0": 229.01760000000024,
+     "E": 76.40176429657015,
+     "drop": 0.6663934811273453,
+     "dual": 0,
+     "freeBad": 57,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 1.155256760171231e-16,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 14,
+     "E0": 25.80480000000003,
+     "E": 3.379100736673206,
+     "drop": 0.8690514657477213,
+     "dual": 0,
+     "freeBad": 52,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 7,
+     "joints": 6,
+     "chords": 700,
+     "maxOutside": 3.0451860424938063e-16,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 1,
+     "iter": 18,
+     "E0": 36.480000000000025,
+     "E": 2.9218915150573013,
+     "drop": 0.9199042896091749,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 334.61760000000004,
+     "E": 5.675246934997315e-12,
+     "drop": 0.999999999999983,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 4.614053526372943e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 19,
+     "E0": 48.76799999999997,
+     "E": 4.524018897586008,
+     "drop": 0.9072338644687908,
+     "dual": 19,
+     "freeBad": 58,
+     "rotate": 19,
+     "rest": 0,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 379186
+       }
+      ]
+     },
+     "last": {
+      "i": 18,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 379186
+       }
+      ]
+     }
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 1.6926753778197063e-17,
+     "jointGap": 0,
+     "tangentGap": 1.3322676295501878e-15,
+     "active": 3,
+     "iter": 15,
+     "E0": 162.04800000000017,
+     "E": 55.619671854046956,
+     "drop": 0.6567703899212154,
+     "dual": 0,
+     "freeBad": 9,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 7,
+     "joints": 6,
+     "chords": 700,
+     "maxOutside": 1.7836376647698577e-16,
+     "jointGap": 0,
+     "tangentGap": 1.3322676295501878e-15,
+     "active": 3,
+     "iter": 17,
+     "E0": 49.30560000000005,
+     "E": 6.748157587098043,
+     "drop": 0.863136082167177,
+     "dual": 45,
+     "freeBad": 8,
+     "rotate": 0,
+     "rest": 45,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 368,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 276018
+       }
+      ]
+     },
+     "last": {
+      "i": 426,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 276018
+       }
+      ]
+     }
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 3.849005810083383e-16,
+     "jointGap": 0,
+     "tangentGap": 1.3322676295501878e-15,
+     "active": 2,
+     "iter": 19,
+     "E0": 82.79040000000012,
+     "E": 7.116287914397469,
+     "drop": 0.9140445279356367,
+     "dual": 0,
+     "freeBad": 16,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 8,
+     "joints": 7,
+     "chords": 800,
+     "maxOutside": 1.1679688013875633e-17,
+     "jointGap": 0,
+     "tangentGap": 6.661338147750939e-16,
+     "active": 2,
+     "iter": 18,
+     "E0": 265.65119999999996,
+     "E": 28.490181904925507,
+     "drop": 0.8927534228908979,
+     "dual": 22,
+     "freeBad": 0,
+     "rotate": 14,
+     "rest": 8,
+     "r0": true,
+     "r1": true,
+     "staticStart": true,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 73312
+       }
+      ]
+     },
+     "last": {
+      "i": 885,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 91213
+       }
+      ]
+     }
+    },
+    {
+     "curves": 1,
+     "joints": 0,
+     "chords": 100,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 21,
+     "E0": 34.56,
+     "E": 7.858034220878645e-12,
+     "drop": 0.9999999999997726,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 0,
+     "iter": 19,
+     "E0": 8.601600000000014,
+     "E": 0.6144000000220015,
+     "drop": 0.9285714285688709,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 5,
+     "joints": 4,
+     "chords": 500,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 1.6782945342419286e-16,
+     "active": 0,
+     "iter": 19,
+     "E0": 48.076800000000034,
+     "E": 5.6244057416681015,
+     "drop": 0.88301206108418,
+     "dual": 6,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 6,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 426,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 201265
+       }
+      ]
+     },
+     "last": {
+      "i": 431,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 201265
+       }
+      ]
+     }
+    },
+    {
+     "curves": 4,
+     "joints": 3,
+     "chords": 400,
+     "maxOutside": 1.2636310285359704e-16,
+     "jointGap": 0,
+     "tangentGap": 1.6653345369377348e-16,
+     "active": 1,
+     "iter": 20,
+     "E0": 53.068799999999996,
+     "E": 5.167385609475417,
+     "drop": 0.9026285574673741,
+     "dual": 8,
+     "freeBad": 0,
+     "rotate": 1,
+     "rest": 7,
+     "r0": true,
+     "r1": false,
+     "staticStart": true,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 0,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 118971
+       },
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 117030
+       }
+      ]
+     },
+     "last": {
+      "i": 7,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 118971
+       }
+      ]
+     }
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 0,
+     "jointGap": 0,
+     "tangentGap": 6.661338147750939e-16,
+     "active": 1,
+     "iter": 19,
+     "E0": 74.11200000000002,
+     "E": 8.181742875640044,
+     "drop": 0.8896029944457032,
+     "dual": 9,
+     "freeBad": 71,
+     "rotate": 0,
+     "rest": 9,
+     "r0": false,
+     "r1": true,
+     "staticStart": false,
+     "staticEnd": true,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 311,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 82309
+       }
+      ]
+     },
+     "last": {
+      "i": 349,
+      "why": [
+       {
+        "end": "front",
+        "type": "ellipsoid",
+        "obstacle": 66269
+       }
+      ]
+     }
+    },
+    {
+     "curves": 6,
+     "joints": 5,
+     "chords": 600,
+     "maxOutside": 3.4854054513218946e-16,
+     "jointGap": 0,
+     "tangentGap": 1.3322676295501878e-15,
+     "active": 2,
+     "iter": 20,
+     "E0": 117.88800000000015,
+     "E": 15.16039877118784,
+     "drop": 0.8713999832791478,
+     "dual": 0,
+     "freeBad": 31,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 3,
+     "joints": 2,
+     "chords": 300,
+     "maxOutside": 1.617299948195914e-16,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 1,
+     "iter": 19,
+     "E0": 36.48000000000008,
+     "E": 3.976952644325453,
+     "drop": 0.8909826577761666,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 8.377692222448526e-17,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 3,
+     "E0": 344.1407999999999,
+     "E": 43.21959139178785,
+     "drop": 0.8744130559591079,
+     "dual": 8,
+     "freeBad": 15,
+     "rotate": 0,
+     "rest": 8,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": [
+      "ellipsoid"
+     ],
+     "first": {
+      "i": 2,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 113391
+       }
+      ]
+     },
+     "last": {
+      "i": 9,
+      "why": [
+       {
+        "end": "back",
+        "type": "ellipsoid",
+        "obstacle": 34515
+       }
+      ]
+     }
+    },
+    {
+     "curves": 2,
+     "joints": 1,
+     "chords": 200,
+     "maxOutside": 1.205224832406445e-16,
+     "jointGap": 0,
+     "tangentGap": 0,
+     "active": 2,
+     "iter": 5,
+     "E0": 233.85600000000028,
+     "E": 20.899407108074104,
+     "drop": 0.910631298285808,
+     "dual": 0,
+     "freeBad": 0,
+     "rotate": 0,
+     "rest": 0,
+     "r0": false,
+     "r1": false,
+     "staticStart": false,
+     "staticEnd": false,
+     "reason": []
+    }
+   ]
+  }
+ ]
+}

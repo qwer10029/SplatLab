@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>教室环线 · 三维浏览</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="loop.css">
+<script type="importmap">{"imports":{"three":"/three.js"}}</script>
+<style>
+#viewer{position:relative;overflow:hidden;border:1px solid var(--edge);border-radius:13px;background:#0b1218;height:clamp(420px,calc(100svh - 267px),890px)}
+#cloud{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#cloud:active{cursor:grabbing}
+#info{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:88%;width:max-content;color:var(--muted);text-align:center}
+#info a,.player button{color:var(--signal)}
+#counter{min-width:95px}
+#action{font-size:14px;white-space:nowrap}
+#details{font-size:14px;color:var(--muted)}
+#reset{border:1px solid var(--edge);border-radius:8px;padding:6px 12px;font-size:14px}
+@media(max-width:810px){#viewer{height:58svh;min-height:340px}.player{grid-template-columns:1fr auto auto}#details{font-size:12px}#counter{min-width:0}#reset{font-size:12px}.seg button{white-space:nowrap;padding:7px}.player button{font-size:13px}#hint{max-width:100%}}
+</style>
+</head>
+<body>
+<main class="shell">
+  <header>
+    <div class="identity">
+      <svg viewBox="0 0 44 44" width="40" height="40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" d="M10 28V10h25v24H10"/><path d="m4 27 6 7-6 7h7l6-7-6-7Z" fill="currentColor"/><path fill="currentColor" d="M17 17h11v10H17z" opacity=".38"/></svg>
+      <div><small>SPLAT LAB</small><h1>教室环线</h1></div>
+    </div>
+    <nav><a href="./">环线回放</a><a href="orbit.html" aria-current="page">三维浏览</a><a href="nav/?scene=class">交互规划</a></nav>
+  </header>
+  <div class="toolbar">
+    <div class="seg" role="group" aria-label="机位">
+      <button id="free" aria-pressed="true">自由旋转</button>
+      <button id="above" aria-pressed="false">正上方</button>
+      <button id="camera" aria-pressed="false">拍摄机位</button>
+    </div>
+    <span id="details"></span>
+  </div>
+  <div id="viewer">
+    <canvas id="cloud" aria-label="可旋转缩放的三维高斯重建"></canvas>
+    <p id="info">正在加载三维地图…</p>
+  </div>
+  <div class="player">
+    <button id="action">沿机位浏览</button>
+    <input id="progress" aria-label="原视频帧号" type="range" min="0" max="661" value="0">
+    <div id="counter">第 0 帧</div>
+    <button id="reset">恢复全图</button>
+  </div>
+  <footer><span id="hint">拖动旋转，滚轮或双指缩放，按住 Shift 拖动平移。</span><span>侧面与背面观测较少，可能出现空洞或重影。</span></footer>
+</main>
+<script type="module" src="orbit.mjs"></script>
+</body></html>

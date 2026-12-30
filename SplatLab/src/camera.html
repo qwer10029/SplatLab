@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Splat Lab · 手机相机</title>
+<style>body{margin:0;background:#08111e;color:#75efc9;font:16px/1.5 sans-serif}video{width:100%;height:100dvh;object-fit:contain;display:block}header{position:fixed;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#08111ee6;padding:12px 16px}button{font:inherit;flex:none;border:1px solid #598181;background:#173434;color:inherit;border-radius:8px;padding:6px 12px}</style>
+<link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"/three.js"}}</script>
+<video autoplay playsinline muted></video>
+<canvas id="ar" hidden style="position:fixed;inset:0;width:100%;height:100dvh;object-fit:contain;background:#08111e;pointer-events:none"></canvas>
+<header><div>启动后置摄像头…</div><label style="white-space:nowrap;font-size:13px"><input type="checkbox" id="mirror"> 同步叠加</label><button>停止采集</button></header><script>
+const v=document.querySelector('video'),s=document.querySelector('div'),c=document.createElement('canvas')
+const button=document.querySelector('button')
+const name=x=>({room:'房间',class:'教室环线',classic:'旧教室'}[x]||'未知')
+const ar=document.getElementById('ar')
+const mirror=document.getElementById('mirror')
+let augment,expiry,started=false
+const hide=()=>{ar.hidden=true;clearTimeout(expiry)}
+function loadOverlay(){
+ if(started)return
+ started=true
+ import('/studio/phone.mjs').then(m=>{augment=m.phoneView(ar)}).catch(()=>{started=false;mirror.checked=false})
+}
+mirror.onchange=()=>mirror.checked?loadOverlay():hide()
+button.onclick=()=>{
+ if(!v.srcObject)return location.reload()
+ v.srcObject.getTracks().forEach(t=>t.stop());v.srcObject=null;hide()
+ s.textContent='已停止采集';button.textContent='重新连接'
+}
+async function loop(){
+ if(!v.srcObject)return
+ try{
+ const w=v.videoWidth,h=v.videoHeight,a=w>h?16/9:9/16
+ const sw=Math.min(w,h*a),sh=sw/a,scale=Math.min(1,1080/Math.max(sw,sh))
+ c.width=Math.round(scale*sw);c.height=Math.round(scale*sh)
+ c.getContext('2d').drawImage(v,(w-sw)/2,(h-sh)/2,sw,sh,0,0,c.width,c.height)
+ const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.9))
+ if(!v.srcObject)return
+ const url=mirror.checked?'/camera?overlay=1&shown='+(ar.hidden?'0':'1'):'/camera'
+ const res=await fetch(url,{method:'POST',headers:{'X-Lab':'1'},body:b,signal:AbortSignal.timeout(15000)})
+ if(!res.ok)throw Error('camera')
+ const packet=await res.json(),{ready,failed,pose,scene,drive}=packet
+ if(!v.srcObject)return
+ if(drive&&!augment)loadOverlay()
+ let shown=false
+ if(mirror.checked&&augment&&drive&&pose){
+   try{shown=augment(c,packet)}catch{augment=null;started=false;mirror.checked=false}
+ }
+ if(shown){ar.hidden=false;clearTimeout(expiry);expiry=setTimeout(hide,1200)}
+ else hide()
+ s.textContent=name(scene)+' · '+(failed?'地图加载失败，请检查电脑端':pose?(shown?'仿真叠加':'已定位')+' · '+pose.inliers+' 内点 · '+pose.error+' px':ready?'请对准过道、地面和固定物件':'正在加载地图…')
+ }catch{hide();if(v.srcObject)s.textContent='正在重连，请检查 USB 或相机服务'}
+ setTimeout(loop,60)
+}
+;(async()=>{v.srcObject=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:1280,height:720,aspectRatio:{ideal:16/9}}})
+ await v.play()
+ document.onvisibilitychange=()=>{if(!document.hidden&&v.srcObject)navigator.wakeLock?.request('screen').catch(()=>{})}
+ document.onvisibilitychange();loop()})().catch(e=>{s.textContent=e.name==='NotAllowedError'?'请允许相机权限后重试':e.message;button.textContent='重试'})
+</script>

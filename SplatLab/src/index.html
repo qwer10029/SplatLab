@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Splat Lab · 导航实验室</title>
+<link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"/three.js"}}</script>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><div><b class="brand">◈ SPLAT LAB</b><h1>高斯地图自主导航</h1></div>
+<div class="metrics"><small id="stats"></small><button id="margin" title="跳到全路径最小 K* 所在的复验线段。K* 大于 1 表示分离">计算中</button></div>
+<div id="scenes"><a href="?scene=room">房间</a><a href="?scene=class">教室环线</a><a href="?scene=classic">旧教室</a></div></header>
+<nav id="steps"></nav>
+<div class="row edit">
+<div id="modes" role="group" aria-label="点选工具"></div>
+<span id="tip">点击地图或实拍地面</span>
+<button id="virtual" title="在前方路线自动选择一个可绕行的位置">前方投障</button>
+<button id="undo" disabled>撤销</button><button id="clear" disabled>清空障碍</button>
+</div>
+<section>
+<article>
+<div class="row tools"><strong>俯视规划</strong><button id="lap" hidden title="按顺序连续跑完四条过道，并返回起点">绕行一圈</button><span id="goals"></span><button id="fit">全图</button><button id="compare" title="对比有无走廊约束的平滑路线，并按机身朝向复验前后双球">曲线对比</button></div>
+<canvas id="map" width="1200" height="744" aria-label="俯视地图，点击设置起点、终点或障碍"></canvas>
+<div class="row legend" id="legend"></div>
+</article>
+<aside>
+<div class="row"><strong id="source">实拍投影</strong><small id="pose">正在加载</small><button id="example" hidden title="定格在纸箱后，切换下方深度遮挡查看差异">遮挡示例</button><button id="phone" hidden>手机实时</button></div>
+<canvas id="photo" width="960" height="540" aria-label="实拍投影，点击地面设置起点、终点或障碍"></canvas>
+<div class="row view"><label><input type="checkbox" id="follow" checked> 跟随</label><input aria-label="实拍视角" type="range" id="camera" value="0"><span id="camNo"></span><button id="anchor" hidden title="把机器狗放在当前镜头内可通行的地面，重设环线">镜头内起跑</button><label id="layers"><input type="checkbox" id="overlay" checked> 叠加导航</label><label title="用当前机位的 3DGS 期望深度遮挡机器狗和虚拟椭球"><input type="checkbox" id="depth" checked> 深度遮挡</label></div>
+<div id="readout"><h2 id="title"></h2><div id="io"></div><p id="detail">读取高斯、标签和离线定位结果…</p>
+<div id="inspect" hidden><label>碰撞函数二分 <input id="bisect" type="range" min="1" max="18" value="18"></label><small id="kv"></small></div></div>
+</aside></section>
+<footer><div class="row"><button id="play">▶ 播放</button><button id="prev" title="上一步（左方向键）">◀</button><button id="next" title="下一步（右方向键）">▶</button>
+<input id="scrub" type="range" value="0" min="0" aria-label="本环节进度"><strong id="num"></strong>
+<select id="speed" aria-label="播放速度"><option value=".25">慢放</option><option value="1" selected>标准</option><option value="3">快放</option></select>
+<button id="restart">从头演示</button></div></footer>
+<div class="row hint"><span id="status" role="status">正在计算…</span><span class="keys">← → 单步　·　空格播放</span></div>
+</main><script type="module" src="app.mjs"></script></html>

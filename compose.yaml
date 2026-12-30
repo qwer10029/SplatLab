@@ -1,0 +1,21 @@
+name: splatlab
+x-runtime: &runtime
+  image: cv2026-gs:torch24cu124
+  working_dir: /app
+  gpus: all
+  environment:
+    PYTHONUNBUFFERED: 1
+    OPENBLAS_NUM_THREADS: 2
+    OMP_NUM_THREADS: 4
+  entrypoint: ["python"]
+  volumes:
+    - ./mobile:/app:ro
+    - ./demo:/site:ro
+    - ./local:/data:ro
+    - ./SplatLab:/lab:ro
+
+services:
+  field:
+    <<: *runtime
+    command: ["/lab/src/field.py"]
+    ports: ["127.0.0.1:8790:8790"]
